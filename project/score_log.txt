@@ -282136,3 +282136,2907 @@
 2023-06-02 12:52:46,550 12119 Attacker 0 score 10
 2023-06-02 12:52:46,550 12120 Defender compromised cost 10 actions cost -1212
 2023-06-02 12:52:46,550 12120 Attacker 0 score 10
+2023-06-04 00:27:44,247 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:44,247 0 Attacker 0 score 0
+2023-06-04 00:27:44,247 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:44,247 1 Attacker 0 score 0
+2023-06-04 00:27:44,248 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:44,248 2 Attacker 0 score 0
+2023-06-04 00:27:44,248 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:44,248 3 Attacker 0 score 0
+2023-06-04 00:27:44,248 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:44,248 4 Attacker 0 score 0
+2023-06-04 00:27:44,248 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:44,248 5 Attacker 0 score 0
+2023-06-04 00:27:44,248 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:44,248 6 Attacker 0 score 0
+2023-06-04 00:27:44,249 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:44,249 7 Attacker 0 score 0
+2023-06-04 00:27:44,249 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:44,249 8 Attacker 0 score 0
+2023-06-04 00:27:44,249 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:44,249 9 Attacker 0 score 0
+2023-06-04 00:27:44,249 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:44,249 10 Attacker 0 score 0
+2023-06-04 00:27:44,249 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:44,250 11 Attacker 0 score 0
+2023-06-04 00:27:44,250 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:44,250 12 Attacker 0 score 0
+2023-06-04 00:27:44,250 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:44,250 13 Attacker 0 score 0
+2023-06-04 00:27:44,250 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:44,250 14 Attacker 0 score 0
+2023-06-04 00:27:44,250 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:44,250 15 Attacker 0 score 0
+2023-06-04 00:27:44,251 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:44,251 16 Attacker 0 score 0
+2023-06-04 00:27:44,251 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:44,251 17 Attacker 0 score 0
+2023-06-04 00:27:44,251 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:44,251 18 Attacker 0 score 0
+2023-06-04 00:27:44,251 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:44,251 19 Attacker 0 score 0
+2023-06-04 00:27:44,251 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:44,251 20 Attacker 0 score 0
+2023-06-04 00:27:44,255 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:44,255 21 Attacker 0 score 0
+2023-06-04 00:27:44,255 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:44,255 22 Attacker 0 score 0
+2023-06-04 00:27:44,255 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:44,255 23 Attacker 0 score 0
+2023-06-04 00:27:44,255 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:44,256 24 Attacker 0 score 0
+2023-06-04 00:27:44,256 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:44,256 25 Attacker 0 score 0
+2023-06-04 00:27:44,256 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:44,256 26 Attacker 0 score 0
+2023-06-04 00:27:44,256 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:44,256 27 Attacker 0 score 0
+2023-06-04 00:27:44,256 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:44,256 28 Attacker 0 score 0
+2023-06-04 00:27:44,256 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:44,256 29 Attacker 0 score 0
+2023-06-04 00:27:44,257 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:44,257 30 Attacker 0 score 0
+2023-06-04 00:27:44,257 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:44,257 31 Attacker 0 score 0
+2023-06-04 00:27:44,257 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:44,257 32 Attacker 0 score 0
+2023-06-04 00:27:44,257 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:44,257 33 Attacker 0 score 0
+2023-06-04 00:27:44,257 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:44,257 34 Attacker 0 score 0
+2023-06-04 00:27:44,258 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:44,258 35 Attacker 0 score 0
+2023-06-04 00:27:44,258 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:44,258 36 Attacker 0 score 0
+2023-06-04 00:27:44,258 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:44,258 37 Attacker 0 score 0
+2023-06-04 00:27:44,258 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:44,258 38 Attacker 0 score 0
+2023-06-04 00:27:44,258 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:44,258 39 Attacker 0 score 0
+2023-06-04 00:27:44,259 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:44,259 40 Attacker 0 score 0
+2023-06-04 00:27:44,259 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:44,259 41 Attacker 0 score 0
+2023-06-04 00:27:44,259 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:44,259 42 Attacker 0 score 0
+2023-06-04 00:27:44,259 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:44,259 43 Attacker 0 score 0
+2023-06-04 00:27:44,259 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:44,259 44 Attacker 0 score 0
+2023-06-04 00:27:44,259 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:44,259 45 Attacker 0 score 0
+2023-06-04 00:27:44,260 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:44,260 46 Attacker 0 score 0
+2023-06-04 00:27:44,260 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:44,260 47 Attacker 0 score 0
+2023-06-04 00:27:44,260 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:44,260 48 Attacker 0 score 0
+2023-06-04 00:27:44,260 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:44,260 49 Attacker 0 score 0
+2023-06-04 00:27:44,261 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:44,261 50 Attacker 0 score 0
+2023-06-04 00:27:44,263 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:44,263 51 Attacker 0 score 0
+2023-06-04 00:27:44,263 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:44,263 52 Attacker 0 score 0
+2023-06-04 00:27:44,263 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:44,263 53 Attacker 0 score 0
+2023-06-04 00:27:44,264 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:44,264 54 Attacker 0 score 0
+2023-06-04 00:27:44,264 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:44,264 55 Attacker 0 score 0
+2023-06-04 00:27:44,264 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:44,264 56 Attacker 0 score 0
+2023-06-04 00:27:44,264 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:44,264 57 Attacker 0 score 0
+2023-06-04 00:27:44,264 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:44,264 58 Attacker 0 score 0
+2023-06-04 00:27:44,265 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:44,265 59 Attacker 0 score 0
+2023-06-04 00:27:44,265 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:44,265 60 Attacker 0 score 0
+2023-06-04 00:27:44,265 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:44,265 61 Attacker 0 score 0
+2023-06-04 00:27:44,266 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:44,266 62 Attacker 0 score 0
+2023-06-04 00:27:44,266 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:44,266 63 Attacker 0 score 0
+2023-06-04 00:27:44,266 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:44,266 64 Attacker 0 score 0
+2023-06-04 00:27:44,266 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:44,266 65 Attacker 0 score 0
+2023-06-04 00:27:44,267 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:44,267 66 Attacker 0 score 0
+2023-06-04 00:27:44,267 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:44,267 67 Attacker 0 score 0
+2023-06-04 00:27:44,267 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:44,267 68 Attacker 0 score 0
+2023-06-04 00:27:44,267 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:44,267 69 Attacker 0 score 0
+2023-06-04 00:27:44,267 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:44,267 70 Attacker 0 score 0
+2023-06-04 00:27:44,268 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:44,268 71 Attacker 0 score 0
+2023-06-04 00:27:44,268 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:44,268 72 Attacker 0 score 0
+2023-06-04 00:27:44,269 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:44,269 73 Attacker 0 score 0
+2023-06-04 00:27:44,269 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:44,269 74 Attacker 0 score 0
+2023-06-04 00:27:44,269 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:44,269 75 Attacker 0 score 0
+2023-06-04 00:27:44,269 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:44,269 76 Attacker 0 score 0
+2023-06-04 00:27:44,269 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:44,269 77 Attacker 0 score 0
+2023-06-04 00:27:44,269 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:44,269 78 Attacker 0 score 0
+2023-06-04 00:27:44,269 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:44,269 79 Attacker 0 score 0
+2023-06-04 00:27:44,270 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:44,270 80 Attacker 0 score 0
+2023-06-04 00:27:44,273 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:44,273 81 Attacker 0 score 0
+2023-06-04 00:27:44,273 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:44,273 82 Attacker 0 score 0
+2023-06-04 00:27:44,273 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:44,273 83 Attacker 0 score 0
+2023-06-04 00:27:44,274 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:44,274 84 Attacker 0 score 0
+2023-06-04 00:27:44,274 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:44,274 85 Attacker 0 score 0
+2023-06-04 00:27:44,274 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:44,274 86 Attacker 0 score 0
+2023-06-04 00:27:44,274 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:44,275 87 Attacker 0 score 0
+2023-06-04 00:27:44,275 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:44,275 88 Attacker 0 score 0
+2023-06-04 00:27:44,275 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:44,275 89 Attacker 0 score 0
+2023-06-04 00:27:44,275 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:44,275 90 Attacker 0 score 0
+2023-06-04 00:27:44,276 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:44,276 91 Attacker 0 score 0
+2023-06-04 00:27:44,276 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:44,276 92 Attacker 0 score 0
+2023-06-04 00:27:44,276 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:44,276 93 Attacker 0 score 0
+2023-06-04 00:27:44,276 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:44,276 94 Attacker 0 score 0
+2023-06-04 00:27:44,276 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:44,277 95 Attacker 0 score 0
+2023-06-04 00:27:44,277 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:44,277 96 Attacker 0 score 0
+2023-06-04 00:27:44,277 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:44,277 97 Attacker 0 score 0
+2023-06-04 00:27:44,277 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:44,277 98 Attacker 0 score 0
+2023-06-04 00:27:44,277 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:44,277 99 Attacker 0 score 0
+2023-06-04 00:27:44,277 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:44,277 100 Attacker 0 score 0
+2023-06-04 00:27:44,278 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:44,278 101 Attacker 0 score 0
+2023-06-04 00:27:44,278 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:44,278 102 Attacker 0 score 0
+2023-06-04 00:27:44,278 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:44,278 103 Attacker 0 score 0
+2023-06-04 00:27:44,279 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:44,279 104 Attacker 0 score 0
+2023-06-04 00:27:44,279 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:44,279 105 Attacker 0 score 0
+2023-06-04 00:27:44,279 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:44,279 106 Attacker 0 score 0
+2023-06-04 00:27:44,279 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:44,279 107 Attacker 0 score 0
+2023-06-04 00:27:44,279 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:44,279 108 Attacker 0 score 0
+2023-06-04 00:27:44,279 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:44,279 109 Attacker 0 score 0
+2023-06-04 00:27:44,279 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:44,280 110 Attacker 0 score 0
+2023-06-04 00:27:44,281 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:44,281 111 Attacker 0 score 0
+2023-06-04 00:27:44,281 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:44,281 112 Attacker 0 score 0
+2023-06-04 00:27:44,281 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:44,281 113 Attacker 0 score 0
+2023-06-04 00:27:44,281 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:44,281 114 Attacker 0 score 0
+2023-06-04 00:27:44,282 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:44,282 115 Attacker 0 score 0
+2023-06-04 00:27:44,282 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:44,282 116 Attacker 0 score 0
+2023-06-04 00:27:44,282 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:44,282 117 Attacker 0 score 0
+2023-06-04 00:27:44,282 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:44,282 118 Attacker 0 score 0
+2023-06-04 00:27:44,283 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:44,283 119 Attacker 0 score 0
+2023-06-04 00:27:44,283 120 Defender compromised cost 0 actions cost -12
+2023-06-04 00:27:44,283 120 Attacker 0 score 0
+2023-06-04 00:27:48,326 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:48,327 0 Attacker 0 score 0
+2023-06-04 00:27:48,327 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:48,327 1 Attacker 0 score 0
+2023-06-04 00:27:48,327 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:48,327 2 Attacker 0 score 0
+2023-06-04 00:27:48,327 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:48,327 3 Attacker 0 score 0
+2023-06-04 00:27:48,327 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:48,327 4 Attacker 0 score 0
+2023-06-04 00:27:48,327 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:48,327 5 Attacker 0 score 0
+2023-06-04 00:27:48,327 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:48,327 6 Attacker 0 score 0
+2023-06-04 00:27:48,327 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:48,328 7 Attacker 0 score 0
+2023-06-04 00:27:48,328 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:48,328 8 Attacker 0 score 0
+2023-06-04 00:27:48,328 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:27:48,328 9 Attacker 0 score 0
+2023-06-04 00:27:48,328 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:48,329 10 Attacker 0 score 0
+2023-06-04 00:27:48,329 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:48,329 11 Attacker 0 score 0
+2023-06-04 00:27:48,329 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:48,329 12 Attacker 0 score 0
+2023-06-04 00:27:48,329 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:48,329 13 Attacker 0 score 0
+2023-06-04 00:27:48,329 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:48,329 14 Attacker 0 score 0
+2023-06-04 00:27:48,330 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:48,330 15 Attacker 0 score 0
+2023-06-04 00:27:48,330 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:48,330 16 Attacker 0 score 0
+2023-06-04 00:27:48,330 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:48,330 17 Attacker 0 score 0
+2023-06-04 00:27:48,330 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:48,330 18 Attacker 0 score 0
+2023-06-04 00:27:48,330 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:27:48,330 19 Attacker 0 score 0
+2023-06-04 00:27:48,331 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:48,331 20 Attacker 0 score 0
+2023-06-04 00:27:48,332 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:48,332 21 Attacker 0 score 0
+2023-06-04 00:27:48,332 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:48,332 22 Attacker 0 score 0
+2023-06-04 00:27:48,332 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:48,333 23 Attacker 0 score 0
+2023-06-04 00:27:48,333 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:48,333 24 Attacker 0 score 0
+2023-06-04 00:27:48,333 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:48,333 25 Attacker 0 score 0
+2023-06-04 00:27:48,333 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:48,333 26 Attacker 0 score 0
+2023-06-04 00:27:48,333 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:48,333 27 Attacker 0 score 0
+2023-06-04 00:27:48,333 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:48,333 28 Attacker 0 score 0
+2023-06-04 00:27:48,333 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:27:48,333 29 Attacker 0 score 0
+2023-06-04 00:27:48,334 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:48,334 30 Attacker 0 score 0
+2023-06-04 00:27:48,334 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:48,334 31 Attacker 0 score 0
+2023-06-04 00:27:48,334 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:48,334 32 Attacker 0 score 0
+2023-06-04 00:27:48,334 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:48,335 33 Attacker 0 score 0
+2023-06-04 00:27:48,335 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:48,335 34 Attacker 0 score 0
+2023-06-04 00:27:48,335 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:48,335 35 Attacker 0 score 0
+2023-06-04 00:27:48,335 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:48,335 36 Attacker 0 score 0
+2023-06-04 00:27:48,335 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:48,335 37 Attacker 0 score 0
+2023-06-04 00:27:48,335 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:48,335 38 Attacker 0 score 0
+2023-06-04 00:27:48,335 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:27:48,335 39 Attacker 0 score 0
+2023-06-04 00:27:48,336 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:48,336 40 Attacker 0 score 0
+2023-06-04 00:27:48,336 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:48,336 41 Attacker 0 score 0
+2023-06-04 00:27:48,336 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:48,336 42 Attacker 0 score 0
+2023-06-04 00:27:48,337 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:48,337 43 Attacker 0 score 0
+2023-06-04 00:27:48,337 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:48,337 44 Attacker 0 score 0
+2023-06-04 00:27:48,337 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:48,337 45 Attacker 0 score 0
+2023-06-04 00:27:48,337 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:48,337 46 Attacker 0 score 0
+2023-06-04 00:27:48,337 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:48,337 47 Attacker 0 score 0
+2023-06-04 00:27:48,337 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:48,337 48 Attacker 0 score 0
+2023-06-04 00:27:48,337 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:27:48,337 49 Attacker 0 score 0
+2023-06-04 00:27:48,338 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:48,338 50 Attacker 0 score 0
+2023-06-04 00:27:48,341 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:48,341 51 Attacker 0 score 0
+2023-06-04 00:27:48,341 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:48,341 52 Attacker 0 score 0
+2023-06-04 00:27:48,341 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:48,341 53 Attacker 0 score 0
+2023-06-04 00:27:48,341 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:48,341 54 Attacker 0 score 0
+2023-06-04 00:27:48,341 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:48,341 55 Attacker 0 score 0
+2023-06-04 00:27:48,341 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:48,341 56 Attacker 0 score 0
+2023-06-04 00:27:48,342 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:48,342 57 Attacker 0 score 0
+2023-06-04 00:27:48,342 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:48,342 58 Attacker 0 score 0
+2023-06-04 00:27:48,342 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:27:48,342 59 Attacker 0 score 0
+2023-06-04 00:27:48,342 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:48,342 60 Attacker 0 score 0
+2023-06-04 00:27:48,343 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:48,343 61 Attacker 0 score 0
+2023-06-04 00:27:48,343 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:48,343 62 Attacker 0 score 0
+2023-06-04 00:27:48,343 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:48,343 63 Attacker 0 score 0
+2023-06-04 00:27:48,343 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:48,343 64 Attacker 0 score 0
+2023-06-04 00:27:48,343 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:48,343 65 Attacker 0 score 0
+2023-06-04 00:27:48,343 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:48,344 66 Attacker 0 score 0
+2023-06-04 00:27:48,344 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:48,344 67 Attacker 0 score 0
+2023-06-04 00:27:48,344 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:48,344 68 Attacker 0 score 0
+2023-06-04 00:27:48,344 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:27:48,344 69 Attacker 0 score 0
+2023-06-04 00:27:48,345 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:48,345 70 Attacker 0 score 0
+2023-06-04 00:27:48,345 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:48,345 71 Attacker 0 score 0
+2023-06-04 00:27:48,345 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:48,345 72 Attacker 0 score 0
+2023-06-04 00:27:48,345 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:48,345 73 Attacker 0 score 0
+2023-06-04 00:27:48,345 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:48,346 74 Attacker 0 score 0
+2023-06-04 00:27:48,346 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:48,346 75 Attacker 0 score 0
+2023-06-04 00:27:48,346 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:48,346 76 Attacker 0 score 0
+2023-06-04 00:27:48,346 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:48,346 77 Attacker 0 score 0
+2023-06-04 00:27:48,346 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:48,346 78 Attacker 0 score 0
+2023-06-04 00:27:48,346 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:27:48,346 79 Attacker 0 score 0
+2023-06-04 00:27:48,347 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:48,347 80 Attacker 0 score 0
+2023-06-04 00:27:48,347 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:48,347 81 Attacker 0 score 0
+2023-06-04 00:27:48,347 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:48,348 82 Attacker 0 score 0
+2023-06-04 00:27:48,348 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:48,348 83 Attacker 0 score 0
+2023-06-04 00:27:48,348 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:48,348 84 Attacker 0 score 0
+2023-06-04 00:27:48,348 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:48,348 85 Attacker 0 score 0
+2023-06-04 00:27:48,348 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:48,348 86 Attacker 0 score 0
+2023-06-04 00:27:48,348 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:48,348 87 Attacker 0 score 0
+2023-06-04 00:27:48,348 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:48,348 88 Attacker 0 score 0
+2023-06-04 00:27:48,348 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:27:48,349 89 Attacker 0 score 0
+2023-06-04 00:27:48,349 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:48,349 90 Attacker 0 score 0
+2023-06-04 00:27:48,349 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:48,349 91 Attacker 0 score 0
+2023-06-04 00:27:48,349 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:48,349 92 Attacker 0 score 0
+2023-06-04 00:27:48,349 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:48,349 93 Attacker 0 score 0
+2023-06-04 00:27:48,350 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:48,350 94 Attacker 0 score 0
+2023-06-04 00:27:48,350 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:48,350 95 Attacker 0 score 0
+2023-06-04 00:27:48,350 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:48,350 96 Attacker 0 score 0
+2023-06-04 00:27:48,350 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:48,350 97 Attacker 0 score 0
+2023-06-04 00:27:48,350 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:48,350 98 Attacker 0 score 0
+2023-06-04 00:27:48,350 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:27:48,350 99 Attacker 0 score 0
+2023-06-04 00:27:48,351 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:48,351 100 Attacker 0 score 0
+2023-06-04 00:27:48,351 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:48,351 101 Attacker 0 score 0
+2023-06-04 00:27:48,351 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:48,351 102 Attacker 0 score 0
+2023-06-04 00:27:48,351 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:48,351 103 Attacker 0 score 0
+2023-06-04 00:27:48,351 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:48,351 104 Attacker 0 score 0
+2023-06-04 00:27:48,351 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:48,351 105 Attacker 0 score 0
+2023-06-04 00:27:48,352 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:48,352 106 Attacker 0 score 0
+2023-06-04 00:27:48,352 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:48,352 107 Attacker 0 score 0
+2023-06-04 00:27:48,352 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:48,352 108 Attacker 0 score 0
+2023-06-04 00:27:48,352 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:27:48,352 109 Attacker 0 score 0
+2023-06-04 00:27:48,352 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:48,352 110 Attacker 0 score 0
+2023-06-04 00:27:48,353 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:48,353 111 Attacker 0 score 0
+2023-06-04 00:27:48,354 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:48,354 112 Attacker 0 score 0
+2023-06-04 00:27:48,354 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:48,354 113 Attacker 0 score 0
+2023-06-04 00:27:48,354 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:48,354 114 Attacker 0 score 0
+2023-06-04 00:27:48,354 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:48,354 115 Attacker 0 score 0
+2023-06-04 00:27:48,354 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:48,354 116 Attacker 0 score 0
+2023-06-04 00:27:48,354 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:48,354 117 Attacker 0 score 0
+2023-06-04 00:27:48,355 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:48,355 118 Attacker 0 score 0
+2023-06-04 00:27:48,355 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:27:48,355 119 Attacker 0 score 0
+2023-06-04 00:27:48,355 120 Defender compromised cost 100 actions cost -12
+2023-06-04 00:27:48,355 120 Attacker 0 score 100
+2023-06-04 00:30:58,091 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:30:58,091 0 Attacker 0 score 0
+2023-06-04 00:30:58,092 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:30:58,092 1 Attacker 0 score 0
+2023-06-04 00:30:58,092 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:30:58,092 2 Attacker 0 score 0
+2023-06-04 00:30:58,092 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:30:58,092 3 Attacker 0 score 0
+2023-06-04 00:30:58,092 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:30:58,092 4 Attacker 0 score 0
+2023-06-04 00:30:58,092 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:30:58,092 5 Attacker 0 score 0
+2023-06-04 00:30:58,093 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:30:58,093 6 Attacker 0 score 0
+2023-06-04 00:30:58,093 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:30:58,093 7 Attacker 0 score 0
+2023-06-04 00:30:58,093 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:30:58,093 8 Attacker 0 score 0
+2023-06-04 00:30:58,093 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:30:58,093 9 Attacker 0 score 0
+2023-06-04 00:30:58,094 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:30:58,094 10 Attacker 0 score 0
+2023-06-04 00:30:58,094 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:30:58,094 11 Attacker 0 score 0
+2023-06-04 00:30:58,094 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:30:58,094 12 Attacker 0 score 0
+2023-06-04 00:30:58,094 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:30:58,094 13 Attacker 0 score 0
+2023-06-04 00:30:58,095 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:30:58,095 14 Attacker 0 score 0
+2023-06-04 00:30:58,095 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:30:58,095 15 Attacker 0 score 0
+2023-06-04 00:30:58,095 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:30:58,095 16 Attacker 0 score 0
+2023-06-04 00:30:58,095 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:30:58,095 17 Attacker 0 score 0
+2023-06-04 00:30:58,095 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:30:58,095 18 Attacker 0 score 0
+2023-06-04 00:30:58,096 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:30:58,096 19 Attacker 0 score 0
+2023-06-04 00:30:58,096 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:30:58,096 20 Attacker 0 score 0
+2023-06-04 00:30:58,098 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:30:58,098 21 Attacker 0 score 0
+2023-06-04 00:30:58,098 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:30:58,098 22 Attacker 0 score 0
+2023-06-04 00:30:58,098 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:30:58,098 23 Attacker 0 score 0
+2023-06-04 00:30:58,098 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:30:58,099 24 Attacker 0 score 0
+2023-06-04 00:30:58,099 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:30:58,099 25 Attacker 0 score 0
+2023-06-04 00:30:58,099 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:30:58,099 26 Attacker 0 score 0
+2023-06-04 00:30:58,099 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:30:58,099 27 Attacker 0 score 0
+2023-06-04 00:30:58,099 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:30:58,099 28 Attacker 0 score 0
+2023-06-04 00:30:58,099 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:30:58,099 29 Attacker 0 score 0
+2023-06-04 00:30:58,099 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:30:58,099 30 Attacker 0 score 0
+2023-06-04 00:30:58,100 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:30:58,100 31 Attacker 0 score 0
+2023-06-04 00:30:58,100 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:30:58,100 32 Attacker 0 score 0
+2023-06-04 00:30:58,100 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:30:58,100 33 Attacker 0 score 0
+2023-06-04 00:30:58,100 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:30:58,100 34 Attacker 0 score 0
+2023-06-04 00:30:58,100 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:30:58,100 35 Attacker 0 score 0
+2023-06-04 00:30:58,100 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:30:58,100 36 Attacker 0 score 0
+2023-06-04 00:30:58,100 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:30:58,101 37 Attacker 0 score 0
+2023-06-04 00:30:58,101 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:30:58,101 38 Attacker 0 score 0
+2023-06-04 00:30:58,101 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:30:58,101 39 Attacker 0 score 0
+2023-06-04 00:30:58,101 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:30:58,102 40 Attacker 0 score 0
+2023-06-04 00:30:58,102 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:30:58,102 41 Attacker 0 score 0
+2023-06-04 00:30:58,102 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:30:58,102 42 Attacker 0 score 0
+2023-06-04 00:30:58,102 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:30:58,102 43 Attacker 0 score 0
+2023-06-04 00:30:58,102 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:30:58,102 44 Attacker 0 score 0
+2023-06-04 00:30:58,102 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:30:58,102 45 Attacker 0 score 0
+2023-06-04 00:30:58,103 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:30:58,103 46 Attacker 0 score 0
+2023-06-04 00:30:58,103 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:30:58,103 47 Attacker 0 score 0
+2023-06-04 00:30:58,103 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:30:58,103 48 Attacker 0 score 0
+2023-06-04 00:30:58,103 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:30:58,103 49 Attacker 0 score 0
+2023-06-04 00:30:58,104 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:30:58,104 50 Attacker 0 score 0
+2023-06-04 00:30:58,106 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:30:58,106 51 Attacker 0 score 0
+2023-06-04 00:30:58,106 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:30:58,106 52 Attacker 0 score 0
+2023-06-04 00:30:58,106 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:30:58,106 53 Attacker 0 score 0
+2023-06-04 00:30:58,106 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:30:58,106 54 Attacker 0 score 0
+2023-06-04 00:30:58,106 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:30:58,106 55 Attacker 0 score 0
+2023-06-04 00:30:58,106 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:30:58,107 56 Attacker 0 score 0
+2023-06-04 00:30:58,107 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:30:58,107 57 Attacker 0 score 0
+2023-06-04 00:30:58,107 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:30:58,107 58 Attacker 0 score 0
+2023-06-04 00:30:58,107 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:30:58,107 59 Attacker 0 score 0
+2023-06-04 00:30:58,107 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:30:58,107 60 Attacker 0 score 0
+2023-06-04 00:30:58,108 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:30:58,108 61 Attacker 0 score 0
+2023-06-04 00:30:58,108 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:30:58,108 62 Attacker 0 score 0
+2023-06-04 00:30:58,108 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:30:58,108 63 Attacker 0 score 0
+2023-06-04 00:30:58,108 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:30:58,108 64 Attacker 0 score 0
+2023-06-04 00:30:58,108 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:30:58,108 65 Attacker 0 score 0
+2023-06-04 00:30:58,108 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:30:58,108 66 Attacker 0 score 0
+2023-06-04 00:30:58,108 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:30:58,108 67 Attacker 0 score 0
+2023-06-04 00:30:58,109 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:30:58,109 68 Attacker 0 score 0
+2023-06-04 00:30:58,109 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:30:58,109 69 Attacker 0 score 0
+2023-06-04 00:30:58,109 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:30:58,109 70 Attacker 0 score 0
+2023-06-04 00:30:58,109 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:30:58,109 71 Attacker 0 score 0
+2023-06-04 00:30:58,109 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:30:58,110 72 Attacker 0 score 0
+2023-06-04 00:30:58,110 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:30:58,110 73 Attacker 0 score 0
+2023-06-04 00:30:58,110 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:30:58,110 74 Attacker 0 score 0
+2023-06-04 00:30:58,110 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:30:58,110 75 Attacker 0 score 0
+2023-06-04 00:30:58,110 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:30:58,110 76 Attacker 0 score 0
+2023-06-04 00:30:58,110 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:30:58,110 77 Attacker 0 score 0
+2023-06-04 00:30:58,110 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:30:58,110 78 Attacker 0 score 0
+2023-06-04 00:30:58,110 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:30:58,111 79 Attacker 0 score 0
+2023-06-04 00:30:58,111 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:30:58,111 80 Attacker 0 score 0
+2023-06-04 00:30:58,112 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:30:58,113 81 Attacker 0 score 0
+2023-06-04 00:30:58,113 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:30:58,113 82 Attacker 0 score 0
+2023-06-04 00:30:58,113 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:30:58,113 83 Attacker 0 score 0
+2023-06-04 00:30:58,113 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:30:58,113 84 Attacker 0 score 0
+2023-06-04 00:30:58,113 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:30:58,113 85 Attacker 0 score 0
+2023-06-04 00:30:58,114 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:30:58,114 86 Attacker 0 score 0
+2023-06-04 00:30:58,114 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:30:58,114 87 Attacker 0 score 0
+2023-06-04 00:30:58,114 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:30:58,114 88 Attacker 0 score 0
+2023-06-04 00:30:58,114 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:30:58,114 89 Attacker 0 score 0
+2023-06-04 00:30:58,114 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:30:58,115 90 Attacker 0 score 0
+2023-06-04 00:30:58,115 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:30:58,115 91 Attacker 0 score 0
+2023-06-04 00:30:58,115 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:30:58,115 92 Attacker 0 score 0
+2023-06-04 00:30:58,116 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:30:58,116 93 Attacker 0 score 0
+2023-06-04 00:30:58,116 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:30:58,116 94 Attacker 0 score 0
+2023-06-04 00:30:58,116 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:30:58,116 95 Attacker 0 score 0
+2023-06-04 00:30:58,116 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:30:58,116 96 Attacker 0 score 0
+2023-06-04 00:30:58,116 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:30:58,116 97 Attacker 0 score 0
+2023-06-04 00:30:58,116 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:30:58,116 98 Attacker 0 score 0
+2023-06-04 00:30:58,116 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:30:58,116 99 Attacker 0 score 0
+2023-06-04 00:30:58,117 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:30:58,117 100 Attacker 0 score 0
+2023-06-04 00:30:58,118 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:30:58,118 101 Attacker 0 score 0
+2023-06-04 00:30:58,118 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:30:58,118 102 Attacker 0 score 0
+2023-06-04 00:30:58,118 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:30:58,118 103 Attacker 0 score 0
+2023-06-04 00:30:58,118 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:30:58,118 104 Attacker 0 score 0
+2023-06-04 00:30:58,118 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:30:58,118 105 Attacker 0 score 0
+2023-06-04 00:30:58,118 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:30:58,118 106 Attacker 0 score 0
+2023-06-04 00:30:58,118 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:30:58,118 107 Attacker 0 score 0
+2023-06-04 00:30:58,119 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:30:58,119 108 Attacker 0 score 0
+2023-06-04 00:30:58,119 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:30:58,119 109 Attacker 0 score 0
+2023-06-04 00:30:58,119 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:30:58,119 110 Attacker 0 score 0
+2023-06-04 00:30:58,120 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:30:58,120 111 Attacker 0 score 0
+2023-06-04 00:30:58,120 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:30:58,120 112 Attacker 0 score 0
+2023-06-04 00:30:58,120 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:30:58,121 113 Attacker 0 score 0
+2023-06-04 00:30:58,121 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:30:58,121 114 Attacker 0 score 0
+2023-06-04 00:30:58,121 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:30:58,121 115 Attacker 0 score 0
+2023-06-04 00:30:58,121 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:30:58,121 116 Attacker 0 score 0
+2023-06-04 00:30:58,121 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:30:58,121 117 Attacker 0 score 0
+2023-06-04 00:30:58,121 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:30:58,121 118 Attacker 0 score 0
+2023-06-04 00:30:58,121 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:30:58,122 119 Attacker 0 score 0
+2023-06-04 00:30:58,122 120 Defender compromised cost 100 actions cost -12
+2023-06-04 00:30:58,122 120 Attacker 0 score 100
+2023-06-04 00:31:01,363 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:01,363 0 Attacker 0 score 0
+2023-06-04 00:31:01,364 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:01,364 1 Attacker 0 score 0
+2023-06-04 00:31:01,364 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:01,364 2 Attacker 0 score 0
+2023-06-04 00:31:01,364 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:01,364 3 Attacker 0 score 0
+2023-06-04 00:31:01,364 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:01,364 4 Attacker 0 score 0
+2023-06-04 00:31:01,364 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:01,364 5 Attacker 0 score 0
+2023-06-04 00:31:01,364 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:01,365 6 Attacker 0 score 0
+2023-06-04 00:31:01,365 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:01,365 7 Attacker 0 score 0
+2023-06-04 00:31:01,365 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:01,365 8 Attacker 0 score 0
+2023-06-04 00:31:01,365 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:01,365 9 Attacker 0 score 0
+2023-06-04 00:31:01,366 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:01,366 10 Attacker 0 score 0
+2023-06-04 00:31:01,366 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:01,366 11 Attacker 0 score 0
+2023-06-04 00:31:01,366 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:01,366 12 Attacker 0 score 0
+2023-06-04 00:31:01,366 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:01,367 13 Attacker 0 score 0
+2023-06-04 00:31:01,367 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:01,367 14 Attacker 0 score 0
+2023-06-04 00:31:01,367 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:01,367 15 Attacker 0 score 0
+2023-06-04 00:31:01,367 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:01,367 16 Attacker 0 score 0
+2023-06-04 00:31:01,367 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:01,367 17 Attacker 0 score 0
+2023-06-04 00:31:01,367 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:01,367 18 Attacker 0 score 0
+2023-06-04 00:31:01,367 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:01,368 19 Attacker 0 score 0
+2023-06-04 00:31:01,368 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:01,368 20 Attacker 0 score 0
+2023-06-04 00:31:01,369 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:01,370 21 Attacker 0 score 0
+2023-06-04 00:31:01,370 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:01,370 22 Attacker 0 score 0
+2023-06-04 00:31:01,370 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:01,370 23 Attacker 0 score 0
+2023-06-04 00:31:01,370 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:01,370 24 Attacker 0 score 0
+2023-06-04 00:31:01,370 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:01,370 25 Attacker 0 score 0
+2023-06-04 00:31:01,370 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:01,370 26 Attacker 0 score 0
+2023-06-04 00:31:01,370 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:01,370 27 Attacker 0 score 0
+2023-06-04 00:31:01,370 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:01,370 28 Attacker 0 score 0
+2023-06-04 00:31:01,370 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:01,371 29 Attacker 0 score 0
+2023-06-04 00:31:01,371 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:01,371 30 Attacker 0 score 0
+2023-06-04 00:31:01,371 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:01,372 31 Attacker 0 score 0
+2023-06-04 00:31:01,372 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:01,372 32 Attacker 0 score 0
+2023-06-04 00:31:01,372 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:01,372 33 Attacker 0 score 0
+2023-06-04 00:31:01,372 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:01,372 34 Attacker 0 score 0
+2023-06-04 00:31:01,372 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:01,372 35 Attacker 0 score 0
+2023-06-04 00:31:01,372 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:01,372 36 Attacker 0 score 0
+2023-06-04 00:31:01,372 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:01,372 37 Attacker 0 score 0
+2023-06-04 00:31:01,372 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:01,372 38 Attacker 0 score 0
+2023-06-04 00:31:01,372 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:01,373 39 Attacker 0 score 0
+2023-06-04 00:31:01,373 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:01,373 40 Attacker 0 score 0
+2023-06-04 00:31:01,374 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:01,374 41 Attacker 0 score 0
+2023-06-04 00:31:01,374 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:01,374 42 Attacker 0 score 0
+2023-06-04 00:31:01,374 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:01,374 43 Attacker 0 score 0
+2023-06-04 00:31:01,374 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:01,374 44 Attacker 0 score 0
+2023-06-04 00:31:01,374 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:01,374 45 Attacker 0 score 0
+2023-06-04 00:31:01,374 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:01,374 46 Attacker 0 score 0
+2023-06-04 00:31:01,374 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:01,374 47 Attacker 0 score 0
+2023-06-04 00:31:01,375 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:01,375 48 Attacker 0 score 0
+2023-06-04 00:31:01,375 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:01,375 49 Attacker 0 score 0
+2023-06-04 00:31:01,375 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:01,375 50 Attacker 0 score 0
+2023-06-04 00:31:01,378 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:01,378 51 Attacker 0 score 0
+2023-06-04 00:31:01,378 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:01,378 52 Attacker 0 score 0
+2023-06-04 00:31:01,378 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:01,378 53 Attacker 0 score 0
+2023-06-04 00:31:01,378 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:01,378 54 Attacker 0 score 0
+2023-06-04 00:31:01,378 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:01,378 55 Attacker 0 score 0
+2023-06-04 00:31:01,379 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:01,379 56 Attacker 0 score 0
+2023-06-04 00:31:01,379 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:01,379 57 Attacker 0 score 0
+2023-06-04 00:31:01,379 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:01,379 58 Attacker 0 score 0
+2023-06-04 00:31:01,379 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:01,379 59 Attacker 0 score 0
+2023-06-04 00:31:01,380 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:01,380 60 Attacker 0 score 0
+2023-06-04 00:31:01,380 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:01,380 61 Attacker 0 score 0
+2023-06-04 00:31:01,380 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:01,380 62 Attacker 0 score 0
+2023-06-04 00:31:01,380 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:01,380 63 Attacker 0 score 0
+2023-06-04 00:31:01,380 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:01,380 64 Attacker 0 score 0
+2023-06-04 00:31:01,381 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:01,381 65 Attacker 0 score 0
+2023-06-04 00:31:01,381 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:01,381 66 Attacker 0 score 0
+2023-06-04 00:31:01,381 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:01,381 67 Attacker 0 score 0
+2023-06-04 00:31:01,381 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:01,381 68 Attacker 0 score 0
+2023-06-04 00:31:01,381 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:01,381 69 Attacker 0 score 0
+2023-06-04 00:31:01,382 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:01,382 70 Attacker 0 score 0
+2023-06-04 00:31:01,382 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:01,382 71 Attacker 0 score 0
+2023-06-04 00:31:01,382 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:01,382 72 Attacker 0 score 0
+2023-06-04 00:31:01,382 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:01,382 73 Attacker 0 score 0
+2023-06-04 00:31:01,382 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:01,382 74 Attacker 0 score 0
+2023-06-04 00:31:01,382 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:01,382 75 Attacker 0 score 0
+2023-06-04 00:31:01,383 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:01,383 76 Attacker 0 score 0
+2023-06-04 00:31:01,383 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:01,383 77 Attacker 0 score 0
+2023-06-04 00:31:01,383 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:01,383 78 Attacker 0 score 0
+2023-06-04 00:31:01,383 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:01,383 79 Attacker 0 score 0
+2023-06-04 00:31:01,383 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:01,384 80 Attacker 0 score 0
+2023-06-04 00:31:01,386 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:01,386 81 Attacker 0 score 0
+2023-06-04 00:31:01,386 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:01,386 82 Attacker 0 score 0
+2023-06-04 00:31:01,386 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:01,386 83 Attacker 0 score 0
+2023-06-04 00:31:01,386 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:01,386 84 Attacker 0 score 0
+2023-06-04 00:31:01,386 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:01,386 85 Attacker 0 score 0
+2023-06-04 00:31:01,386 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:01,386 86 Attacker 0 score 0
+2023-06-04 00:31:01,386 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:01,386 87 Attacker 0 score 0
+2023-06-04 00:31:01,386 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:01,386 88 Attacker 0 score 0
+2023-06-04 00:31:01,387 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:01,387 89 Attacker 0 score 0
+2023-06-04 00:31:01,387 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:01,387 90 Attacker 0 score 0
+2023-06-04 00:31:01,387 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:01,388 91 Attacker 0 score 0
+2023-06-04 00:31:01,388 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:01,388 92 Attacker 0 score 0
+2023-06-04 00:31:01,388 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:01,388 93 Attacker 0 score 0
+2023-06-04 00:31:01,388 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:01,388 94 Attacker 0 score 0
+2023-06-04 00:31:01,388 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:01,388 95 Attacker 0 score 0
+2023-06-04 00:31:01,388 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:01,388 96 Attacker 0 score 0
+2023-06-04 00:31:01,388 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:01,388 97 Attacker 0 score 0
+2023-06-04 00:31:01,388 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:01,388 98 Attacker 0 score 0
+2023-06-04 00:31:01,388 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:01,388 99 Attacker 0 score 0
+2023-06-04 00:31:01,389 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:01,389 100 Attacker 0 score 0
+2023-06-04 00:31:01,389 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:01,390 101 Attacker 0 score 0
+2023-06-04 00:31:01,390 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:01,390 102 Attacker 0 score 0
+2023-06-04 00:31:01,390 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:01,390 103 Attacker 0 score 0
+2023-06-04 00:31:01,390 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:01,390 104 Attacker 0 score 0
+2023-06-04 00:31:01,390 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:01,390 105 Attacker 0 score 0
+2023-06-04 00:31:01,390 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:01,390 106 Attacker 0 score 0
+2023-06-04 00:31:01,390 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:01,390 107 Attacker 0 score 0
+2023-06-04 00:31:01,391 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:01,391 108 Attacker 0 score 0
+2023-06-04 00:31:01,391 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:01,391 109 Attacker 0 score 0
+2023-06-04 00:31:01,392 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:01,392 110 Attacker 0 score 0
+2023-06-04 00:31:01,393 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:01,393 111 Attacker 0 score 0
+2023-06-04 00:31:01,393 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:01,394 112 Attacker 0 score 0
+2023-06-04 00:31:01,394 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:01,394 113 Attacker 0 score 0
+2023-06-04 00:31:01,394 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:01,394 114 Attacker 0 score 0
+2023-06-04 00:31:01,394 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:01,394 115 Attacker 0 score 0
+2023-06-04 00:31:01,394 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:01,394 116 Attacker 0 score 0
+2023-06-04 00:31:01,394 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:01,394 117 Attacker 0 score 0
+2023-06-04 00:31:01,394 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:01,394 118 Attacker 0 score 0
+2023-06-04 00:31:01,394 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:01,394 119 Attacker 0 score 0
+2023-06-04 00:31:01,395 120 Defender compromised cost 100 actions cost -12
+2023-06-04 00:31:01,395 120 Attacker 0 score 100
+2023-06-04 00:31:20,942 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:20,942 0 Attacker 0 score 0
+2023-06-04 00:31:20,942 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:20,942 1 Attacker 0 score 0
+2023-06-04 00:31:20,942 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:20,942 2 Attacker 0 score 0
+2023-06-04 00:31:20,942 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:20,942 3 Attacker 0 score 0
+2023-06-04 00:31:20,942 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:20,942 4 Attacker 0 score 0
+2023-06-04 00:31:20,943 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:20,943 5 Attacker 0 score 0
+2023-06-04 00:31:20,943 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:20,943 6 Attacker 0 score 0
+2023-06-04 00:31:20,943 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:20,944 7 Attacker 0 score 0
+2023-06-04 00:31:20,944 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:20,944 8 Attacker 0 score 0
+2023-06-04 00:31:20,944 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:31:20,944 9 Attacker 0 score 0
+2023-06-04 00:31:20,944 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:20,944 10 Attacker 0 score 0
+2023-06-04 00:31:20,944 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:20,944 11 Attacker 0 score 0
+2023-06-04 00:31:20,944 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:20,944 12 Attacker 0 score 0
+2023-06-04 00:31:20,945 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:20,945 13 Attacker 0 score 0
+2023-06-04 00:31:20,945 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:20,945 14 Attacker 0 score 0
+2023-06-04 00:31:20,945 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:20,945 15 Attacker 0 score 0
+2023-06-04 00:31:20,946 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:20,946 16 Attacker 0 score 0
+2023-06-04 00:31:20,946 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:20,946 17 Attacker 0 score 0
+2023-06-04 00:31:20,946 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:20,946 18 Attacker 0 score 0
+2023-06-04 00:31:20,946 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:31:20,946 19 Attacker 0 score 0
+2023-06-04 00:31:20,946 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:20,946 20 Attacker 0 score 0
+2023-06-04 00:31:20,948 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:20,948 21 Attacker 0 score 0
+2023-06-04 00:31:20,948 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:20,948 22 Attacker 0 score 0
+2023-06-04 00:31:20,948 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:20,948 23 Attacker 0 score 0
+2023-06-04 00:31:20,948 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:20,948 24 Attacker 0 score 0
+2023-06-04 00:31:20,948 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:20,948 25 Attacker 0 score 0
+2023-06-04 00:31:20,948 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:20,948 26 Attacker 0 score 0
+2023-06-04 00:31:20,948 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:20,948 27 Attacker 0 score 0
+2023-06-04 00:31:20,949 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:20,949 28 Attacker 0 score 0
+2023-06-04 00:31:20,949 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:31:20,949 29 Attacker 0 score 0
+2023-06-04 00:31:20,949 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:20,949 30 Attacker 0 score 0
+2023-06-04 00:31:20,950 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:20,950 31 Attacker 0 score 0
+2023-06-04 00:31:20,950 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:20,950 32 Attacker 0 score 0
+2023-06-04 00:31:20,950 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:20,950 33 Attacker 0 score 0
+2023-06-04 00:31:20,950 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:20,950 34 Attacker 0 score 0
+2023-06-04 00:31:20,950 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:20,950 35 Attacker 0 score 0
+2023-06-04 00:31:20,950 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:20,950 36 Attacker 0 score 0
+2023-06-04 00:31:20,950 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:20,950 37 Attacker 0 score 0
+2023-06-04 00:31:20,950 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:20,950 38 Attacker 0 score 0
+2023-06-04 00:31:20,950 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:31:20,950 39 Attacker 0 score 0
+2023-06-04 00:31:20,951 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:20,951 40 Attacker 0 score 0
+2023-06-04 00:31:20,952 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:20,952 41 Attacker 0 score 0
+2023-06-04 00:31:20,952 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:20,952 42 Attacker 0 score 0
+2023-06-04 00:31:20,952 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:20,952 43 Attacker 0 score 0
+2023-06-04 00:31:20,952 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:20,952 44 Attacker 0 score 0
+2023-06-04 00:31:20,952 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:20,952 45 Attacker 0 score 0
+2023-06-04 00:31:20,952 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:20,952 46 Attacker 0 score 0
+2023-06-04 00:31:20,952 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:20,952 47 Attacker 0 score 0
+2023-06-04 00:31:20,952 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:20,952 48 Attacker 0 score 0
+2023-06-04 00:31:20,952 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:31:20,952 49 Attacker 0 score 0
+2023-06-04 00:31:20,953 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:20,953 50 Attacker 0 score 0
+2023-06-04 00:31:20,956 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:20,956 51 Attacker 0 score 0
+2023-06-04 00:31:20,956 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:20,956 52 Attacker 0 score 0
+2023-06-04 00:31:20,956 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:20,956 53 Attacker 0 score 0
+2023-06-04 00:31:20,956 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:20,956 54 Attacker 0 score 0
+2023-06-04 00:31:20,956 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:20,956 55 Attacker 0 score 0
+2023-06-04 00:31:20,956 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:20,956 56 Attacker 0 score 0
+2023-06-04 00:31:20,956 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:20,956 57 Attacker 0 score 0
+2023-06-04 00:31:20,956 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:20,956 58 Attacker 0 score 0
+2023-06-04 00:31:20,957 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:31:20,957 59 Attacker 0 score 0
+2023-06-04 00:31:20,957 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:20,957 60 Attacker 0 score 0
+2023-06-04 00:31:20,958 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:20,958 61 Attacker 0 score 0
+2023-06-04 00:31:20,958 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:20,958 62 Attacker 0 score 0
+2023-06-04 00:31:20,958 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:20,958 63 Attacker 0 score 0
+2023-06-04 00:31:20,958 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:20,958 64 Attacker 0 score 0
+2023-06-04 00:31:20,958 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:20,958 65 Attacker 0 score 0
+2023-06-04 00:31:20,958 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:20,958 66 Attacker 0 score 0
+2023-06-04 00:31:20,958 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:20,958 67 Attacker 0 score 0
+2023-06-04 00:31:20,958 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:20,958 68 Attacker 0 score 0
+2023-06-04 00:31:20,959 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:31:20,959 69 Attacker 0 score 0
+2023-06-04 00:31:20,960 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:20,960 70 Attacker 0 score 0
+2023-06-04 00:31:20,960 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:20,960 71 Attacker 0 score 0
+2023-06-04 00:31:20,960 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:20,960 72 Attacker 0 score 0
+2023-06-04 00:31:20,960 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:20,960 73 Attacker 0 score 0
+2023-06-04 00:31:20,960 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:20,960 74 Attacker 0 score 0
+2023-06-04 00:31:20,960 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:20,960 75 Attacker 0 score 0
+2023-06-04 00:31:20,960 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:20,960 76 Attacker 0 score 0
+2023-06-04 00:31:20,960 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:20,961 77 Attacker 0 score 0
+2023-06-04 00:31:20,961 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:20,961 78 Attacker 0 score 0
+2023-06-04 00:31:20,961 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:31:20,961 79 Attacker 0 score 0
+2023-06-04 00:31:20,961 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:20,961 80 Attacker 0 score 0
+2023-06-04 00:31:20,963 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:20,963 81 Attacker 0 score 0
+2023-06-04 00:31:20,963 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:20,963 82 Attacker 0 score 0
+2023-06-04 00:31:20,963 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:20,963 83 Attacker 0 score 0
+2023-06-04 00:31:20,963 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:20,963 84 Attacker 0 score 0
+2023-06-04 00:31:20,963 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:20,963 85 Attacker 0 score 0
+2023-06-04 00:31:20,963 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:20,964 86 Attacker 0 score 0
+2023-06-04 00:31:20,964 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:20,964 87 Attacker 0 score 0
+2023-06-04 00:31:20,964 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:20,964 88 Attacker 0 score 0
+2023-06-04 00:31:20,964 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:31:20,964 89 Attacker 0 score 0
+2023-06-04 00:31:20,964 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:20,964 90 Attacker 0 score 0
+2023-06-04 00:31:20,964 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:20,964 91 Attacker 0 score 0
+2023-06-04 00:31:20,965 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:20,965 92 Attacker 0 score 0
+2023-06-04 00:31:20,965 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:20,965 93 Attacker 0 score 0
+2023-06-04 00:31:20,966 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:20,966 94 Attacker 0 score 0
+2023-06-04 00:31:20,966 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:20,966 95 Attacker 0 score 0
+2023-06-04 00:31:20,966 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:20,966 96 Attacker 0 score 0
+2023-06-04 00:31:20,966 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:20,966 97 Attacker 0 score 0
+2023-06-04 00:31:20,966 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:20,966 98 Attacker 0 score 0
+2023-06-04 00:31:20,966 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:31:20,966 99 Attacker 0 score 0
+2023-06-04 00:31:20,966 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:20,966 100 Attacker 0 score 0
+2023-06-04 00:31:20,967 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:20,968 101 Attacker 0 score 0
+2023-06-04 00:31:20,968 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:20,968 102 Attacker 0 score 0
+2023-06-04 00:31:20,968 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:20,968 103 Attacker 0 score 0
+2023-06-04 00:31:20,968 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:20,968 104 Attacker 0 score 0
+2023-06-04 00:31:20,968 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:20,968 105 Attacker 0 score 0
+2023-06-04 00:31:20,968 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:20,968 106 Attacker 0 score 0
+2023-06-04 00:31:20,968 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:20,968 107 Attacker 0 score 0
+2023-06-04 00:31:20,968 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:20,968 108 Attacker 0 score 0
+2023-06-04 00:31:20,968 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:31:20,968 109 Attacker 0 score 0
+2023-06-04 00:31:20,969 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:20,969 110 Attacker 0 score 0
+2023-06-04 00:31:20,971 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:20,971 111 Attacker 0 score 0
+2023-06-04 00:31:20,972 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:20,972 112 Attacker 0 score 0
+2023-06-04 00:31:20,972 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:20,972 113 Attacker 0 score 0
+2023-06-04 00:31:20,972 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:20,972 114 Attacker 0 score 0
+2023-06-04 00:31:20,972 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:20,972 115 Attacker 0 score 0
+2023-06-04 00:31:20,973 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:20,973 116 Attacker 0 score 0
+2023-06-04 00:31:20,974 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:20,974 117 Attacker 0 score 0
+2023-06-04 00:31:20,974 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:20,974 118 Attacker 0 score 0
+2023-06-04 00:31:20,974 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:31:20,974 119 Attacker 0 score 0
+2023-06-04 00:31:20,974 120 Defender compromised cost 0 actions cost -12
+2023-06-04 00:31:20,974 120 Attacker 0 score 0
+2023-06-04 00:33:42,637 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:42,637 0 Attacker 0 score 0
+2023-06-04 00:33:42,637 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:42,637 1 Attacker 0 score 0
+2023-06-04 00:33:42,637 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:42,637 2 Attacker 0 score 0
+2023-06-04 00:33:42,638 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:42,638 3 Attacker 0 score 0
+2023-06-04 00:33:42,638 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:42,638 4 Attacker 0 score 0
+2023-06-04 00:33:42,638 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:42,638 5 Attacker 0 score 0
+2023-06-04 00:33:42,638 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:42,638 6 Attacker 0 score 0
+2023-06-04 00:33:42,639 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:42,639 7 Attacker 0 score 0
+2023-06-04 00:33:42,639 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:42,639 8 Attacker 0 score 0
+2023-06-04 00:33:42,639 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:42,639 9 Attacker 0 score 0
+2023-06-04 00:33:42,639 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:42,639 10 Attacker 0 score 0
+2023-06-04 00:33:42,639 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:42,639 11 Attacker 0 score 0
+2023-06-04 00:33:42,640 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:42,640 12 Attacker 0 score 0
+2023-06-04 00:33:42,640 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:42,640 13 Attacker 0 score 0
+2023-06-04 00:33:42,640 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:42,640 14 Attacker 0 score 0
+2023-06-04 00:33:42,640 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:42,640 15 Attacker 0 score 0
+2023-06-04 00:33:42,640 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:42,640 16 Attacker 0 score 0
+2023-06-04 00:33:42,641 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:42,641 17 Attacker 0 score 0
+2023-06-04 00:33:42,641 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:42,641 18 Attacker 0 score 0
+2023-06-04 00:33:42,641 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:42,641 19 Attacker 0 score 0
+2023-06-04 00:33:42,641 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:42,641 20 Attacker 0 score 0
+2023-06-04 00:33:42,642 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:42,642 21 Attacker 0 score 0
+2023-06-04 00:33:42,642 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:42,642 22 Attacker 0 score 0
+2023-06-04 00:33:42,642 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:42,642 23 Attacker 0 score 0
+2023-06-04 00:33:42,643 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:42,643 24 Attacker 0 score 0
+2023-06-04 00:33:42,643 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:42,643 25 Attacker 0 score 0
+2023-06-04 00:33:42,643 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:42,643 26 Attacker 0 score 0
+2023-06-04 00:33:42,643 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:42,643 27 Attacker 0 score 0
+2023-06-04 00:33:42,643 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:42,643 28 Attacker 0 score 0
+2023-06-04 00:33:42,643 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:42,643 29 Attacker 0 score 0
+2023-06-04 00:33:42,643 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:42,643 30 Attacker 0 score 0
+2023-06-04 00:33:42,644 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:42,644 31 Attacker 0 score 0
+2023-06-04 00:33:42,644 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:42,644 32 Attacker 0 score 0
+2023-06-04 00:33:42,644 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:42,644 33 Attacker 0 score 0
+2023-06-04 00:33:42,644 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:42,644 34 Attacker 0 score 0
+2023-06-04 00:33:42,645 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:42,645 35 Attacker 0 score 0
+2023-06-04 00:33:42,645 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:42,645 36 Attacker 0 score 0
+2023-06-04 00:33:42,645 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:42,645 37 Attacker 0 score 0
+2023-06-04 00:33:42,645 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:42,645 38 Attacker 0 score 0
+2023-06-04 00:33:42,645 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:42,645 39 Attacker 0 score 0
+2023-06-04 00:33:42,645 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:42,645 40 Attacker 0 score 0
+2023-06-04 00:33:42,646 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:42,646 41 Attacker 0 score 0
+2023-06-04 00:33:42,646 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:42,646 42 Attacker 0 score 0
+2023-06-04 00:33:42,646 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:42,646 43 Attacker 0 score 0
+2023-06-04 00:33:42,646 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:42,646 44 Attacker 0 score 0
+2023-06-04 00:33:42,646 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:42,646 45 Attacker 0 score 0
+2023-06-04 00:33:42,647 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:42,647 46 Attacker 0 score 0
+2023-06-04 00:33:42,647 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:42,647 47 Attacker 0 score 0
+2023-06-04 00:33:42,647 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:42,647 48 Attacker 0 score 0
+2023-06-04 00:33:42,647 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:42,647 49 Attacker 0 score 0
+2023-06-04 00:33:42,647 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:42,647 50 Attacker 0 score 0
+2023-06-04 00:33:42,650 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:42,650 51 Attacker 0 score 0
+2023-06-04 00:33:42,650 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:42,650 52 Attacker 0 score 0
+2023-06-04 00:33:42,650 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:42,651 53 Attacker 0 score 0
+2023-06-04 00:33:42,651 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:42,651 54 Attacker 0 score 0
+2023-06-04 00:33:42,651 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:42,651 55 Attacker 0 score 0
+2023-06-04 00:33:42,651 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:42,651 56 Attacker 0 score 0
+2023-06-04 00:33:42,651 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:42,651 57 Attacker 0 score 0
+2023-06-04 00:33:42,651 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:42,651 58 Attacker 0 score 0
+2023-06-04 00:33:42,651 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:42,651 59 Attacker 0 score 0
+2023-06-04 00:33:42,651 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:42,651 60 Attacker 0 score 0
+2023-06-04 00:33:42,652 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:42,652 61 Attacker 0 score 0
+2023-06-04 00:33:42,652 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:42,652 62 Attacker 0 score 0
+2023-06-04 00:33:42,653 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:42,653 63 Attacker 0 score 0
+2023-06-04 00:33:42,653 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:42,653 64 Attacker 0 score 0
+2023-06-04 00:33:42,653 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:42,653 65 Attacker 0 score 0
+2023-06-04 00:33:42,653 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:42,653 66 Attacker 0 score 0
+2023-06-04 00:33:42,653 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:42,653 67 Attacker 0 score 0
+2023-06-04 00:33:42,653 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:42,653 68 Attacker 0 score 0
+2023-06-04 00:33:42,653 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:42,653 69 Attacker 0 score 0
+2023-06-04 00:33:42,653 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:42,653 70 Attacker 0 score 0
+2023-06-04 00:33:42,654 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:42,654 71 Attacker 0 score 0
+2023-06-04 00:33:42,655 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:42,655 72 Attacker 0 score 0
+2023-06-04 00:33:42,655 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:42,655 73 Attacker 0 score 0
+2023-06-04 00:33:42,655 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:42,655 74 Attacker 0 score 0
+2023-06-04 00:33:42,655 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:42,655 75 Attacker 0 score 0
+2023-06-04 00:33:42,655 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:42,655 76 Attacker 0 score 0
+2023-06-04 00:33:42,655 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:42,655 77 Attacker 0 score 0
+2023-06-04 00:33:42,655 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:42,655 78 Attacker 0 score 0
+2023-06-04 00:33:42,655 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:42,655 79 Attacker 0 score 0
+2023-06-04 00:33:42,656 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:42,656 80 Attacker 0 score 0
+2023-06-04 00:33:42,657 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:42,657 81 Attacker 0 score 0
+2023-06-04 00:33:42,657 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:42,658 82 Attacker 0 score 0
+2023-06-04 00:33:42,658 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:42,658 83 Attacker 0 score 0
+2023-06-04 00:33:42,658 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:42,658 84 Attacker 0 score 0
+2023-06-04 00:33:42,658 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:42,658 85 Attacker 0 score 0
+2023-06-04 00:33:42,658 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:42,658 86 Attacker 0 score 0
+2023-06-04 00:33:42,659 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:42,659 87 Attacker 0 score 0
+2023-06-04 00:33:42,659 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:42,659 88 Attacker 0 score 0
+2023-06-04 00:33:42,659 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:42,659 89 Attacker 0 score 0
+2023-06-04 00:33:42,659 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:42,659 90 Attacker 0 score 0
+2023-06-04 00:33:42,659 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:42,659 91 Attacker 0 score 0
+2023-06-04 00:33:42,659 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:42,659 92 Attacker 0 score 0
+2023-06-04 00:33:42,660 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:42,660 93 Attacker 0 score 0
+2023-06-04 00:33:42,660 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:42,660 94 Attacker 0 score 0
+2023-06-04 00:33:42,660 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:42,660 95 Attacker 0 score 0
+2023-06-04 00:33:42,660 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:42,660 96 Attacker 0 score 0
+2023-06-04 00:33:42,660 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:42,660 97 Attacker 0 score 0
+2023-06-04 00:33:42,660 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:42,660 98 Attacker 0 score 0
+2023-06-04 00:33:42,661 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:42,661 99 Attacker 0 score 0
+2023-06-04 00:33:42,661 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:42,661 100 Attacker 0 score 0
+2023-06-04 00:33:42,661 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:42,661 101 Attacker 0 score 0
+2023-06-04 00:33:42,661 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:42,661 102 Attacker 0 score 0
+2023-06-04 00:33:42,661 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:42,662 103 Attacker 0 score 0
+2023-06-04 00:33:42,662 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:42,662 104 Attacker 0 score 0
+2023-06-04 00:33:42,662 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:42,662 105 Attacker 0 score 0
+2023-06-04 00:33:42,662 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:42,662 106 Attacker 0 score 0
+2023-06-04 00:33:42,662 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:42,663 107 Attacker 0 score 0
+2023-06-04 00:33:42,663 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:42,663 108 Attacker 0 score 0
+2023-06-04 00:33:42,663 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:42,663 109 Attacker 0 score 0
+2023-06-04 00:33:42,663 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:42,663 110 Attacker 0 score 0
+2023-06-04 00:33:42,665 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:42,665 111 Attacker 0 score 0
+2023-06-04 00:33:42,665 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:42,665 112 Attacker 0 score 0
+2023-06-04 00:33:42,665 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:42,665 113 Attacker 0 score 0
+2023-06-04 00:33:42,665 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:42,665 114 Attacker 0 score 0
+2023-06-04 00:33:42,665 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:42,665 115 Attacker 0 score 0
+2023-06-04 00:33:42,665 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:42,666 116 Attacker 0 score 0
+2023-06-04 00:33:42,666 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:42,666 117 Attacker 0 score 0
+2023-06-04 00:33:42,666 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:42,666 118 Attacker 0 score 0
+2023-06-04 00:33:42,666 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:42,666 119 Attacker 0 score 0
+2023-06-04 00:33:42,666 120 Defender compromised cost 100 actions cost -12
+2023-06-04 00:33:42,667 120 Attacker 0 score 100
+2023-06-04 00:33:48,743 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:48,743 0 Attacker 0 score 0
+2023-06-04 00:33:48,744 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:48,744 1 Attacker 0 score 0
+2023-06-04 00:33:48,744 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:48,744 2 Attacker 0 score 0
+2023-06-04 00:33:48,744 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:48,744 3 Attacker 0 score 0
+2023-06-04 00:33:48,744 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:48,744 4 Attacker 0 score 0
+2023-06-04 00:33:48,744 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:48,744 5 Attacker 0 score 0
+2023-06-04 00:33:48,744 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:48,745 6 Attacker 0 score 0
+2023-06-04 00:33:48,745 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:48,745 7 Attacker 0 score 0
+2023-06-04 00:33:48,745 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:48,745 8 Attacker 0 score 0
+2023-06-04 00:33:48,745 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:33:48,746 9 Attacker 0 score 0
+2023-06-04 00:33:48,746 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:48,746 10 Attacker 0 score 0
+2023-06-04 00:33:48,746 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:48,746 11 Attacker 0 score 0
+2023-06-04 00:33:48,746 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:48,746 12 Attacker 0 score 0
+2023-06-04 00:33:48,746 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:48,746 13 Attacker 0 score 0
+2023-06-04 00:33:48,746 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:48,746 14 Attacker 0 score 0
+2023-06-04 00:33:48,746 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:48,746 15 Attacker 0 score 0
+2023-06-04 00:33:48,747 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:48,747 16 Attacker 0 score 0
+2023-06-04 00:33:48,747 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:48,747 17 Attacker 0 score 0
+2023-06-04 00:33:48,747 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:48,747 18 Attacker 0 score 0
+2023-06-04 00:33:48,747 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:33:48,747 19 Attacker 0 score 0
+2023-06-04 00:33:48,747 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:48,747 20 Attacker 0 score 0
+2023-06-04 00:33:48,750 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:48,750 21 Attacker 0 score 0
+2023-06-04 00:33:48,750 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:48,750 22 Attacker 0 score 0
+2023-06-04 00:33:48,750 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:48,750 23 Attacker 0 score 0
+2023-06-04 00:33:48,750 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:48,750 24 Attacker 0 score 0
+2023-06-04 00:33:48,750 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:48,750 25 Attacker 0 score 0
+2023-06-04 00:33:48,750 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:48,750 26 Attacker 0 score 0
+2023-06-04 00:33:48,750 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:48,750 27 Attacker 0 score 0
+2023-06-04 00:33:48,750 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:48,750 28 Attacker 0 score 0
+2023-06-04 00:33:48,750 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:33:48,751 29 Attacker 0 score 0
+2023-06-04 00:33:48,751 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:48,751 30 Attacker 0 score 0
+2023-06-04 00:33:48,751 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:48,751 31 Attacker 0 score 0
+2023-06-04 00:33:48,751 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:48,752 32 Attacker 0 score 0
+2023-06-04 00:33:48,752 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:48,752 33 Attacker 0 score 0
+2023-06-04 00:33:48,752 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:48,752 34 Attacker 0 score 0
+2023-06-04 00:33:48,752 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:48,752 35 Attacker 0 score 0
+2023-06-04 00:33:48,752 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:48,752 36 Attacker 0 score 0
+2023-06-04 00:33:48,752 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:48,752 37 Attacker 0 score 0
+2023-06-04 00:33:48,752 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:48,752 38 Attacker 0 score 0
+2023-06-04 00:33:48,752 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:33:48,752 39 Attacker 0 score 0
+2023-06-04 00:33:48,752 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:48,752 40 Attacker 0 score 0
+2023-06-04 00:33:48,753 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:48,753 41 Attacker 0 score 0
+2023-06-04 00:33:48,753 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:48,753 42 Attacker 0 score 0
+2023-06-04 00:33:48,754 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:48,754 43 Attacker 0 score 0
+2023-06-04 00:33:48,754 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:48,754 44 Attacker 0 score 0
+2023-06-04 00:33:48,754 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:48,754 45 Attacker 0 score 0
+2023-06-04 00:33:48,754 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:48,754 46 Attacker 0 score 0
+2023-06-04 00:33:48,754 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:48,754 47 Attacker 0 score 0
+2023-06-04 00:33:48,754 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:48,754 48 Attacker 0 score 0
+2023-06-04 00:33:48,754 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:33:48,754 49 Attacker 0 score 0
+2023-06-04 00:33:48,754 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:48,755 50 Attacker 0 score 0
+2023-06-04 00:33:48,756 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:48,756 51 Attacker 0 score 0
+2023-06-04 00:33:48,756 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:48,756 52 Attacker 0 score 0
+2023-06-04 00:33:48,756 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:48,756 53 Attacker 0 score 0
+2023-06-04 00:33:48,756 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:48,756 54 Attacker 0 score 0
+2023-06-04 00:33:48,757 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:48,757 55 Attacker 0 score 0
+2023-06-04 00:33:48,757 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:48,757 56 Attacker 0 score 0
+2023-06-04 00:33:48,757 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:48,758 57 Attacker 0 score 0
+2023-06-04 00:33:48,758 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:48,758 58 Attacker 0 score 0
+2023-06-04 00:33:48,758 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:33:48,758 59 Attacker 0 score 0
+2023-06-04 00:33:48,758 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:48,758 60 Attacker 0 score 0
+2023-06-04 00:33:48,758 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:48,758 61 Attacker 0 score 0
+2023-06-04 00:33:48,758 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:48,759 62 Attacker 0 score 0
+2023-06-04 00:33:48,759 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:48,759 63 Attacker 0 score 0
+2023-06-04 00:33:48,759 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:48,759 64 Attacker 0 score 0
+2023-06-04 00:33:48,759 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:48,759 65 Attacker 0 score 0
+2023-06-04 00:33:48,760 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:48,760 66 Attacker 0 score 0
+2023-06-04 00:33:48,760 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:48,760 67 Attacker 0 score 0
+2023-06-04 00:33:48,760 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:48,760 68 Attacker 0 score 0
+2023-06-04 00:33:48,760 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:33:48,760 69 Attacker 0 score 0
+2023-06-04 00:33:48,760 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:48,760 70 Attacker 0 score 0
+2023-06-04 00:33:48,761 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:48,761 71 Attacker 0 score 0
+2023-06-04 00:33:48,761 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:48,761 72 Attacker 0 score 0
+2023-06-04 00:33:48,761 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:48,761 73 Attacker 0 score 0
+2023-06-04 00:33:48,761 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:48,762 74 Attacker 0 score 0
+2023-06-04 00:33:48,762 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:48,762 75 Attacker 0 score 0
+2023-06-04 00:33:48,762 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:48,762 76 Attacker 0 score 0
+2023-06-04 00:33:48,762 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:48,762 77 Attacker 0 score 0
+2023-06-04 00:33:48,762 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:48,762 78 Attacker 0 score 0
+2023-06-04 00:33:48,762 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:33:48,762 79 Attacker 0 score 0
+2023-06-04 00:33:48,762 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:48,762 80 Attacker 0 score 0
+2023-06-04 00:33:48,766 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:48,766 81 Attacker 0 score 0
+2023-06-04 00:33:48,767 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:48,767 82 Attacker 0 score 0
+2023-06-04 00:33:48,767 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:48,767 83 Attacker 0 score 0
+2023-06-04 00:33:48,767 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:48,767 84 Attacker 0 score 0
+2023-06-04 00:33:48,767 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:48,767 85 Attacker 0 score 0
+2023-06-04 00:33:48,767 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:48,768 86 Attacker 0 score 0
+2023-06-04 00:33:48,768 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:48,768 87 Attacker 0 score 0
+2023-06-04 00:33:48,768 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:48,768 88 Attacker 0 score 0
+2023-06-04 00:33:48,768 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:33:48,768 89 Attacker 0 score 0
+2023-06-04 00:33:48,768 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:48,768 90 Attacker 0 score 0
+2023-06-04 00:33:48,768 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:48,768 91 Attacker 0 score 0
+2023-06-04 00:33:48,769 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:48,769 92 Attacker 0 score 0
+2023-06-04 00:33:48,769 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:48,769 93 Attacker 0 score 0
+2023-06-04 00:33:48,769 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:48,769 94 Attacker 0 score 0
+2023-06-04 00:33:48,769 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:48,769 95 Attacker 0 score 0
+2023-06-04 00:33:48,769 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:48,769 96 Attacker 0 score 0
+2023-06-04 00:33:48,770 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:48,770 97 Attacker 0 score 0
+2023-06-04 00:33:48,770 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:48,770 98 Attacker 0 score 0
+2023-06-04 00:33:48,770 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:33:48,770 99 Attacker 0 score 0
+2023-06-04 00:33:48,770 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:48,770 100 Attacker 0 score 0
+2023-06-04 00:33:48,770 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:48,770 101 Attacker 0 score 0
+2023-06-04 00:33:48,770 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:48,770 102 Attacker 0 score 0
+2023-06-04 00:33:48,771 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:48,771 103 Attacker 0 score 0
+2023-06-04 00:33:48,771 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:48,771 104 Attacker 0 score 0
+2023-06-04 00:33:48,771 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:48,772 105 Attacker 0 score 0
+2023-06-04 00:33:48,772 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:48,772 106 Attacker 0 score 0
+2023-06-04 00:33:48,772 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:48,772 107 Attacker 0 score 0
+2023-06-04 00:33:48,772 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:48,772 108 Attacker 0 score 0
+2023-06-04 00:33:48,772 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:33:48,772 109 Attacker 0 score 0
+2023-06-04 00:33:48,772 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:48,772 110 Attacker 0 score 0
+2023-06-04 00:33:48,774 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:48,774 111 Attacker 0 score 0
+2023-06-04 00:33:48,774 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:48,774 112 Attacker 0 score 0
+2023-06-04 00:33:48,774 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:48,774 113 Attacker 0 score 0
+2023-06-04 00:33:48,774 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:48,774 114 Attacker 0 score 0
+2023-06-04 00:33:48,774 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:48,774 115 Attacker 0 score 0
+2023-06-04 00:33:48,774 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:48,774 116 Attacker 0 score 0
+2023-06-04 00:33:48,774 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:48,774 117 Attacker 0 score 0
+2023-06-04 00:33:48,774 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:48,774 118 Attacker 0 score 0
+2023-06-04 00:33:48,774 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:33:48,774 119 Attacker 0 score 0
+2023-06-04 00:33:48,775 120 Defender compromised cost 0 actions cost -12
+2023-06-04 00:33:48,775 120 Attacker 0 score 0
+2023-06-04 00:34:07,812 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:07,812 0 Attacker 0 score 0
+2023-06-04 00:34:07,812 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:07,812 1 Attacker 0 score 0
+2023-06-04 00:34:07,812 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:07,812 2 Attacker 0 score 0
+2023-06-04 00:34:07,812 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:07,813 3 Attacker 0 score 0
+2023-06-04 00:34:07,813 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:07,813 4 Attacker 0 score 0
+2023-06-04 00:34:07,813 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:07,813 5 Attacker 0 score 0
+2023-06-04 00:34:07,813 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:07,813 6 Attacker 0 score 0
+2023-06-04 00:34:07,813 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:07,813 7 Attacker 0 score 0
+2023-06-04 00:34:07,813 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:07,814 8 Attacker 0 score 0
+2023-06-04 00:34:07,814 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:07,814 9 Attacker 0 score 0
+2023-06-04 00:34:07,814 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:07,814 10 Attacker 0 score 0
+2023-06-04 00:34:07,814 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:07,814 11 Attacker 0 score 0
+2023-06-04 00:34:07,814 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:07,814 12 Attacker 0 score 0
+2023-06-04 00:34:07,815 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:07,815 13 Attacker 0 score 0
+2023-06-04 00:34:07,815 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:07,815 14 Attacker 0 score 0
+2023-06-04 00:34:07,815 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:07,815 15 Attacker 0 score 0
+2023-06-04 00:34:07,815 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:07,816 16 Attacker 0 score 0
+2023-06-04 00:34:07,816 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:07,816 17 Attacker 0 score 0
+2023-06-04 00:34:07,816 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:07,816 18 Attacker 0 score 0
+2023-06-04 00:34:07,816 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:07,816 19 Attacker 0 score 0
+2023-06-04 00:34:07,816 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:07,816 20 Attacker 0 score 0
+2023-06-04 00:34:07,818 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:07,818 21 Attacker 0 score 0
+2023-06-04 00:34:07,818 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:07,818 22 Attacker 0 score 0
+2023-06-04 00:34:07,818 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:07,818 23 Attacker 0 score 0
+2023-06-04 00:34:07,819 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:07,819 24 Attacker 0 score 0
+2023-06-04 00:34:07,819 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:07,819 25 Attacker 0 score 0
+2023-06-04 00:34:07,819 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:07,819 26 Attacker 0 score 0
+2023-06-04 00:34:07,819 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:07,819 27 Attacker 0 score 0
+2023-06-04 00:34:07,819 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:07,819 28 Attacker 0 score 0
+2023-06-04 00:34:07,819 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:07,819 29 Attacker 0 score 0
+2023-06-04 00:34:07,819 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:07,819 30 Attacker 0 score 0
+2023-06-04 00:34:07,820 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:07,820 31 Attacker 0 score 0
+2023-06-04 00:34:07,820 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:07,820 32 Attacker 0 score 0
+2023-06-04 00:34:07,820 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:07,820 33 Attacker 0 score 0
+2023-06-04 00:34:07,820 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:07,820 34 Attacker 0 score 0
+2023-06-04 00:34:07,820 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:07,820 35 Attacker 0 score 0
+2023-06-04 00:34:07,821 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:07,821 36 Attacker 0 score 0
+2023-06-04 00:34:07,821 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:07,821 37 Attacker 0 score 0
+2023-06-04 00:34:07,821 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:07,821 38 Attacker 0 score 0
+2023-06-04 00:34:07,821 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:07,821 39 Attacker 0 score 0
+2023-06-04 00:34:07,821 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:07,821 40 Attacker 0 score 0
+2023-06-04 00:34:07,822 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:07,822 41 Attacker 0 score 0
+2023-06-04 00:34:07,822 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:07,823 42 Attacker 0 score 0
+2023-06-04 00:34:07,823 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:07,823 43 Attacker 0 score 0
+2023-06-04 00:34:07,823 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:07,823 44 Attacker 0 score 0
+2023-06-04 00:34:07,823 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:07,823 45 Attacker 0 score 0
+2023-06-04 00:34:07,823 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:07,823 46 Attacker 0 score 0
+2023-06-04 00:34:07,823 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:07,823 47 Attacker 0 score 0
+2023-06-04 00:34:07,823 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:07,823 48 Attacker 0 score 0
+2023-06-04 00:34:07,824 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:07,824 49 Attacker 0 score 0
+2023-06-04 00:34:07,824 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:07,824 50 Attacker 0 score 0
+2023-06-04 00:34:07,828 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:07,828 51 Attacker 0 score 0
+2023-06-04 00:34:07,828 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:07,828 52 Attacker 0 score 0
+2023-06-04 00:34:07,828 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:07,828 53 Attacker 0 score 0
+2023-06-04 00:34:07,828 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:07,828 54 Attacker 0 score 0
+2023-06-04 00:34:07,829 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:07,829 55 Attacker 0 score 0
+2023-06-04 00:34:07,829 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:07,829 56 Attacker 0 score 0
+2023-06-04 00:34:07,829 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:07,829 57 Attacker 0 score 0
+2023-06-04 00:34:07,829 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:07,829 58 Attacker 0 score 0
+2023-06-04 00:34:07,829 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:07,829 59 Attacker 0 score 0
+2023-06-04 00:34:07,829 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:07,829 60 Attacker 0 score 0
+2023-06-04 00:34:07,830 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:07,830 61 Attacker 0 score 0
+2023-06-04 00:34:07,830 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:07,830 62 Attacker 0 score 0
+2023-06-04 00:34:07,830 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:07,831 63 Attacker 0 score 0
+2023-06-04 00:34:07,831 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:07,831 64 Attacker 0 score 0
+2023-06-04 00:34:07,831 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:07,831 65 Attacker 0 score 0
+2023-06-04 00:34:07,831 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:07,831 66 Attacker 0 score 0
+2023-06-04 00:34:07,831 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:07,831 67 Attacker 0 score 0
+2023-06-04 00:34:07,831 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:07,831 68 Attacker 0 score 0
+2023-06-04 00:34:07,831 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:07,831 69 Attacker 0 score 0
+2023-06-04 00:34:07,831 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:07,832 70 Attacker 0 score 0
+2023-06-04 00:34:07,832 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:07,832 71 Attacker 0 score 0
+2023-06-04 00:34:07,832 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:07,833 72 Attacker 0 score 0
+2023-06-04 00:34:07,833 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:07,833 73 Attacker 0 score 0
+2023-06-04 00:34:07,833 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:07,833 74 Attacker 0 score 0
+2023-06-04 00:34:07,833 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:07,833 75 Attacker 0 score 0
+2023-06-04 00:34:07,833 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:07,833 76 Attacker 0 score 0
+2023-06-04 00:34:07,833 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:07,833 77 Attacker 0 score 0
+2023-06-04 00:34:07,833 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:07,833 78 Attacker 0 score 0
+2023-06-04 00:34:07,833 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:07,833 79 Attacker 0 score 0
+2023-06-04 00:34:07,834 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:07,834 80 Attacker 0 score 0
+2023-06-04 00:34:07,835 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:07,836 81 Attacker 0 score 0
+2023-06-04 00:34:07,836 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:07,836 82 Attacker 0 score 0
+2023-06-04 00:34:07,836 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:07,836 83 Attacker 0 score 0
+2023-06-04 00:34:07,836 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:07,836 84 Attacker 0 score 0
+2023-06-04 00:34:07,836 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:07,836 85 Attacker 0 score 0
+2023-06-04 00:34:07,836 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:07,837 86 Attacker 0 score 0
+2023-06-04 00:34:07,837 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:07,837 87 Attacker 0 score 0
+2023-06-04 00:34:07,837 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:07,837 88 Attacker 0 score 0
+2023-06-04 00:34:07,837 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:07,837 89 Attacker 0 score 0
+2023-06-04 00:34:07,837 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:07,837 90 Attacker 0 score 0
+2023-06-04 00:34:07,837 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:07,837 91 Attacker 0 score 0
+2023-06-04 00:34:07,837 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:07,837 92 Attacker 0 score 0
+2023-06-04 00:34:07,837 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:07,837 93 Attacker 0 score 0
+2023-06-04 00:34:07,838 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:07,838 94 Attacker 0 score 0
+2023-06-04 00:34:07,838 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:07,838 95 Attacker 0 score 0
+2023-06-04 00:34:07,838 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:07,838 96 Attacker 0 score 0
+2023-06-04 00:34:07,838 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:07,839 97 Attacker 0 score 0
+2023-06-04 00:34:07,839 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:07,839 98 Attacker 0 score 0
+2023-06-04 00:34:07,839 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:07,839 99 Attacker 0 score 0
+2023-06-04 00:34:07,839 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:07,839 100 Attacker 0 score 0
+2023-06-04 00:34:07,839 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:07,839 101 Attacker 0 score 0
+2023-06-04 00:34:07,839 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:07,839 102 Attacker 0 score 0
+2023-06-04 00:34:07,840 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:07,840 103 Attacker 0 score 0
+2023-06-04 00:34:07,840 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:07,840 104 Attacker 0 score 0
+2023-06-04 00:34:07,840 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:07,840 105 Attacker 0 score 0
+2023-06-04 00:34:07,840 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:07,840 106 Attacker 0 score 0
+2023-06-04 00:34:07,841 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:07,841 107 Attacker 0 score 0
+2023-06-04 00:34:07,841 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:07,841 108 Attacker 0 score 0
+2023-06-04 00:34:07,841 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:07,841 109 Attacker 0 score 0
+2023-06-04 00:34:07,841 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:07,841 110 Attacker 0 score 0
+2023-06-04 00:34:07,843 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:07,843 111 Attacker 0 score 0
+2023-06-04 00:34:07,843 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:07,843 112 Attacker 0 score 0
+2023-06-04 00:34:07,843 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:07,843 113 Attacker 0 score 0
+2023-06-04 00:34:07,843 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:07,843 114 Attacker 0 score 0
+2023-06-04 00:34:07,843 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:07,844 115 Attacker 0 score 0
+2023-06-04 00:34:07,844 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:07,844 116 Attacker 0 score 0
+2023-06-04 00:34:07,844 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:07,844 117 Attacker 0 score 0
+2023-06-04 00:34:07,844 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:07,844 118 Attacker 0 score 0
+2023-06-04 00:34:07,844 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:07,845 119 Attacker 0 score 0
+2023-06-04 00:34:07,845 120 Defender compromised cost 0 actions cost -12
+2023-06-04 00:34:07,845 120 Attacker 0 score 0
+2023-06-04 00:34:12,994 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:12,994 0 Attacker 0 score 0
+2023-06-04 00:34:12,994 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:12,994 1 Attacker 0 score 0
+2023-06-04 00:34:12,994 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:12,994 2 Attacker 0 score 0
+2023-06-04 00:34:12,994 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:12,994 3 Attacker 0 score 0
+2023-06-04 00:34:12,994 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:12,994 4 Attacker 0 score 0
+2023-06-04 00:34:12,995 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:12,995 5 Attacker 0 score 0
+2023-06-04 00:34:12,995 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:12,995 6 Attacker 0 score 0
+2023-06-04 00:34:12,995 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:12,995 7 Attacker 0 score 0
+2023-06-04 00:34:12,995 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:12,995 8 Attacker 0 score 0
+2023-06-04 00:34:12,995 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:34:12,995 9 Attacker 0 score 0
+2023-06-04 00:34:12,996 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:12,996 10 Attacker 0 score 0
+2023-06-04 00:34:12,996 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:12,996 11 Attacker 0 score 0
+2023-06-04 00:34:12,996 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:12,996 12 Attacker 0 score 0
+2023-06-04 00:34:12,996 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:12,996 13 Attacker 0 score 0
+2023-06-04 00:34:12,996 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:12,996 14 Attacker 0 score 0
+2023-06-04 00:34:12,996 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:12,996 15 Attacker 0 score 0
+2023-06-04 00:34:12,997 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:12,997 16 Attacker 0 score 0
+2023-06-04 00:34:12,997 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:12,997 17 Attacker 0 score 0
+2023-06-04 00:34:12,997 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:12,997 18 Attacker 0 score 0
+2023-06-04 00:34:12,997 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:34:12,997 19 Attacker 0 score 0
+2023-06-04 00:34:12,997 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:12,998 20 Attacker 0 score 0
+2023-06-04 00:34:12,998 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:12,998 21 Attacker 0 score 0
+2023-06-04 00:34:12,999 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:12,999 22 Attacker 0 score 0
+2023-06-04 00:34:12,999 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:12,999 23 Attacker 0 score 0
+2023-06-04 00:34:12,999 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:12,999 24 Attacker 0 score 0
+2023-06-04 00:34:12,999 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:12,999 25 Attacker 0 score 0
+2023-06-04 00:34:12,999 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:12,999 26 Attacker 0 score 0
+2023-06-04 00:34:12,999 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:12,999 27 Attacker 0 score 0
+2023-06-04 00:34:13,000 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:13,000 28 Attacker 0 score 0
+2023-06-04 00:34:13,000 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:34:13,000 29 Attacker 0 score 0
+2023-06-04 00:34:13,000 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:13,000 30 Attacker 0 score 0
+2023-06-04 00:34:13,000 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:13,000 31 Attacker 0 score 0
+2023-06-04 00:34:13,000 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:13,000 32 Attacker 0 score 0
+2023-06-04 00:34:13,000 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:13,000 33 Attacker 0 score 0
+2023-06-04 00:34:13,001 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:13,001 34 Attacker 0 score 0
+2023-06-04 00:34:13,001 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:13,001 35 Attacker 0 score 0
+2023-06-04 00:34:13,001 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:13,001 36 Attacker 0 score 0
+2023-06-04 00:34:13,001 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:13,001 37 Attacker 0 score 0
+2023-06-04 00:34:13,002 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:13,002 38 Attacker 0 score 0
+2023-06-04 00:34:13,002 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:34:13,002 39 Attacker 0 score 0
+2023-06-04 00:34:13,002 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:13,002 40 Attacker 0 score 0
+2023-06-04 00:34:13,002 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:13,002 41 Attacker 0 score 0
+2023-06-04 00:34:13,002 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:13,003 42 Attacker 0 score 0
+2023-06-04 00:34:13,003 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:13,003 43 Attacker 0 score 0
+2023-06-04 00:34:13,003 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:13,003 44 Attacker 0 score 0
+2023-06-04 00:34:13,003 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:13,003 45 Attacker 0 score 0
+2023-06-04 00:34:13,004 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:13,004 46 Attacker 0 score 0
+2023-06-04 00:34:13,004 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:13,004 47 Attacker 0 score 0
+2023-06-04 00:34:13,004 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:13,004 48 Attacker 0 score 0
+2023-06-04 00:34:13,004 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:34:13,004 49 Attacker 0 score 0
+2023-06-04 00:34:13,004 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:13,004 50 Attacker 0 score 0
+2023-06-04 00:34:13,005 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:13,006 51 Attacker 0 score 0
+2023-06-04 00:34:13,006 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:13,006 52 Attacker 0 score 0
+2023-06-04 00:34:13,006 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:13,006 53 Attacker 0 score 0
+2023-06-04 00:34:13,006 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:13,006 54 Attacker 0 score 0
+2023-06-04 00:34:13,006 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:13,006 55 Attacker 0 score 0
+2023-06-04 00:34:13,008 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:13,008 56 Attacker 0 score 0
+2023-06-04 00:34:13,008 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:13,008 57 Attacker 0 score 0
+2023-06-04 00:34:13,008 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:13,009 58 Attacker 0 score 0
+2023-06-04 00:34:13,009 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:34:13,009 59 Attacker 0 score 0
+2023-06-04 00:34:13,009 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:13,009 60 Attacker 0 score 0
+2023-06-04 00:34:13,011 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:13,011 61 Attacker 0 score 0
+2023-06-04 00:34:13,011 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:13,011 62 Attacker 0 score 0
+2023-06-04 00:34:13,011 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:13,011 63 Attacker 0 score 0
+2023-06-04 00:34:13,011 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:13,011 64 Attacker 0 score 0
+2023-06-04 00:34:13,011 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:13,011 65 Attacker 0 score 0
+2023-06-04 00:34:13,012 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:13,012 66 Attacker 0 score 0
+2023-06-04 00:34:13,012 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:13,012 67 Attacker 0 score 0
+2023-06-04 00:34:13,012 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:13,012 68 Attacker 0 score 0
+2023-06-04 00:34:13,012 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:34:13,012 69 Attacker 0 score 0
+2023-06-04 00:34:13,012 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:13,012 70 Attacker 0 score 0
+2023-06-04 00:34:13,012 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:13,013 71 Attacker 0 score 0
+2023-06-04 00:34:13,013 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:13,013 72 Attacker 0 score 0
+2023-06-04 00:34:13,013 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:13,013 73 Attacker 0 score 0
+2023-06-04 00:34:13,013 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:13,013 74 Attacker 0 score 0
+2023-06-04 00:34:13,013 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:13,014 75 Attacker 0 score 0
+2023-06-04 00:34:13,014 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:13,014 76 Attacker 0 score 0
+2023-06-04 00:34:13,014 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:13,014 77 Attacker 0 score 0
+2023-06-04 00:34:13,014 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:13,014 78 Attacker 0 score 0
+2023-06-04 00:34:13,014 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:34:13,014 79 Attacker 0 score 0
+2023-06-04 00:34:13,014 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:13,014 80 Attacker 0 score 0
+2023-06-04 00:34:13,016 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:13,017 81 Attacker 0 score 0
+2023-06-04 00:34:13,017 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:13,017 82 Attacker 0 score 0
+2023-06-04 00:34:13,017 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:13,017 83 Attacker 0 score 0
+2023-06-04 00:34:13,017 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:13,017 84 Attacker 0 score 0
+2023-06-04 00:34:13,018 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:13,018 85 Attacker 0 score 0
+2023-06-04 00:34:13,018 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:13,018 86 Attacker 0 score 0
+2023-06-04 00:34:13,019 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:13,019 87 Attacker 0 score 0
+2023-06-04 00:34:13,019 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:13,019 88 Attacker 0 score 0
+2023-06-04 00:34:13,019 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:34:13,019 89 Attacker 0 score 0
+2023-06-04 00:34:13,019 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:13,019 90 Attacker 0 score 0
+2023-06-04 00:34:13,020 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:13,020 91 Attacker 0 score 0
+2023-06-04 00:34:13,020 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:13,020 92 Attacker 0 score 0
+2023-06-04 00:34:13,020 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:13,020 93 Attacker 0 score 0
+2023-06-04 00:34:13,020 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:13,020 94 Attacker 0 score 0
+2023-06-04 00:34:13,020 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:13,020 95 Attacker 0 score 0
+2023-06-04 00:34:13,020 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:13,020 96 Attacker 0 score 0
+2023-06-04 00:34:13,020 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:13,020 97 Attacker 0 score 0
+2023-06-04 00:34:13,020 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:13,020 98 Attacker 0 score 0
+2023-06-04 00:34:13,020 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:34:13,020 99 Attacker 0 score 0
+2023-06-04 00:34:13,021 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:13,021 100 Attacker 0 score 0
+2023-06-04 00:34:13,022 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:13,022 101 Attacker 0 score 0
+2023-06-04 00:34:13,022 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:13,022 102 Attacker 0 score 0
+2023-06-04 00:34:13,022 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:13,022 103 Attacker 0 score 0
+2023-06-04 00:34:13,022 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:13,022 104 Attacker 0 score 0
+2023-06-04 00:34:13,022 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:13,022 105 Attacker 0 score 0
+2023-06-04 00:34:13,022 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:13,022 106 Attacker 0 score 0
+2023-06-04 00:34:13,022 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:13,022 107 Attacker 0 score 0
+2023-06-04 00:34:13,022 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:13,022 108 Attacker 0 score 0
+2023-06-04 00:34:13,022 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:34:13,023 109 Attacker 0 score 0
+2023-06-04 00:34:13,023 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:13,023 110 Attacker 0 score 0
+2023-06-04 00:34:13,024 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:13,025 111 Attacker 0 score 0
+2023-06-04 00:34:13,025 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:13,025 112 Attacker 0 score 0
+2023-06-04 00:34:13,025 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:13,025 113 Attacker 0 score 0
+2023-06-04 00:34:13,025 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:13,025 114 Attacker 0 score 0
+2023-06-04 00:34:13,025 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:13,025 115 Attacker 0 score 0
+2023-06-04 00:34:13,026 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:13,026 116 Attacker 0 score 0
+2023-06-04 00:34:13,026 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:13,027 117 Attacker 0 score 0
+2023-06-04 00:34:13,027 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:13,027 118 Attacker 0 score 0
+2023-06-04 00:34:13,027 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:34:13,027 119 Attacker 0 score 0
+2023-06-04 00:34:13,028 120 Defender compromised cost 0 actions cost -12
+2023-06-04 00:34:13,028 120 Attacker 0 score 0
+2023-06-04 00:35:28,114 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:28,114 0 Attacker 0 score 0
+2023-06-04 00:35:28,115 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:28,115 1 Attacker 0 score 0
+2023-06-04 00:35:28,115 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:28,115 2 Attacker 0 score 0
+2023-06-04 00:35:28,115 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:28,115 3 Attacker 0 score 0
+2023-06-04 00:35:28,115 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:28,115 4 Attacker 0 score 0
+2023-06-04 00:35:28,116 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:28,116 5 Attacker 0 score 0
+2023-06-04 00:35:28,116 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:28,116 6 Attacker 0 score 0
+2023-06-04 00:35:28,117 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:28,117 7 Attacker 0 score 0
+2023-06-04 00:35:28,117 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:28,117 8 Attacker 0 score 0
+2023-06-04 00:35:28,117 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:28,117 9 Attacker 0 score 0
+2023-06-04 00:35:28,117 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:28,117 10 Attacker 0 score 0
+2023-06-04 00:35:28,118 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:28,119 11 Attacker 0 score 0
+2023-06-04 00:35:28,119 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:28,119 12 Attacker 0 score 0
+2023-06-04 00:35:28,119 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:28,119 13 Attacker 0 score 0
+2023-06-04 00:35:28,119 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:28,119 14 Attacker 0 score 0
+2023-06-04 00:35:28,119 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:28,119 15 Attacker 0 score 0
+2023-06-04 00:35:28,119 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:28,119 16 Attacker 0 score 0
+2023-06-04 00:35:28,119 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:28,119 17 Attacker 0 score 0
+2023-06-04 00:35:28,120 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:28,120 18 Attacker 0 score 0
+2023-06-04 00:35:28,120 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:28,120 19 Attacker 0 score 0
+2023-06-04 00:35:28,121 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:28,121 20 Attacker 0 score 0
+2023-06-04 00:35:28,122 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:28,122 21 Attacker 0 score 0
+2023-06-04 00:35:28,123 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:28,123 22 Attacker 0 score 0
+2023-06-04 00:35:28,123 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:28,123 23 Attacker 0 score 0
+2023-06-04 00:35:28,123 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:28,123 24 Attacker 0 score 0
+2023-06-04 00:35:28,123 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:28,123 25 Attacker 0 score 0
+2023-06-04 00:35:28,123 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:28,123 26 Attacker 0 score 0
+2023-06-04 00:35:28,123 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:28,124 27 Attacker 0 score 0
+2023-06-04 00:35:28,124 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:28,124 28 Attacker 0 score 0
+2023-06-04 00:35:28,125 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:28,125 29 Attacker 0 score 0
+2023-06-04 00:35:28,125 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:28,125 30 Attacker 0 score 0
+2023-06-04 00:35:28,126 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:28,126 31 Attacker 0 score 0
+2023-06-04 00:35:28,126 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:28,127 32 Attacker 0 score 0
+2023-06-04 00:35:28,127 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:28,127 33 Attacker 0 score 0
+2023-06-04 00:35:28,127 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:28,127 34 Attacker 0 score 0
+2023-06-04 00:35:28,127 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:28,127 35 Attacker 0 score 0
+2023-06-04 00:35:28,127 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:28,127 36 Attacker 0 score 0
+2023-06-04 00:35:28,127 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:28,127 37 Attacker 0 score 0
+2023-06-04 00:35:28,127 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:28,127 38 Attacker 0 score 0
+2023-06-04 00:35:28,127 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:28,128 39 Attacker 0 score 0
+2023-06-04 00:35:28,128 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:28,128 40 Attacker 0 score 0
+2023-06-04 00:35:28,129 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:28,129 41 Attacker 0 score 0
+2023-06-04 00:35:28,129 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:28,129 42 Attacker 0 score 0
+2023-06-04 00:35:28,129 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:28,129 43 Attacker 0 score 0
+2023-06-04 00:35:28,129 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:28,129 44 Attacker 0 score 0
+2023-06-04 00:35:28,129 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:28,129 45 Attacker 0 score 0
+2023-06-04 00:35:28,130 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:28,130 46 Attacker 0 score 0
+2023-06-04 00:35:28,130 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:28,130 47 Attacker 0 score 0
+2023-06-04 00:35:28,130 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:28,130 48 Attacker 0 score 0
+2023-06-04 00:35:28,131 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:28,131 49 Attacker 0 score 0
+2023-06-04 00:35:28,131 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:28,131 50 Attacker 0 score 0
+2023-06-04 00:35:28,132 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:28,132 51 Attacker 0 score 0
+2023-06-04 00:35:28,133 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:28,133 52 Attacker 0 score 0
+2023-06-04 00:35:28,133 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:28,133 53 Attacker 0 score 0
+2023-06-04 00:35:28,133 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:28,133 54 Attacker 0 score 0
+2023-06-04 00:35:28,133 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:28,133 55 Attacker 0 score 0
+2023-06-04 00:35:28,133 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:28,133 56 Attacker 0 score 0
+2023-06-04 00:35:28,133 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:28,133 57 Attacker 0 score 0
+2023-06-04 00:35:28,133 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:28,133 58 Attacker 0 score 0
+2023-06-04 00:35:28,133 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:28,133 59 Attacker 0 score 0
+2023-06-04 00:35:28,134 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:28,134 60 Attacker 0 score 0
+2023-06-04 00:35:28,135 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:28,135 61 Attacker 0 score 0
+2023-06-04 00:35:28,135 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:28,135 62 Attacker 0 score 0
+2023-06-04 00:35:28,135 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:28,135 63 Attacker 0 score 0
+2023-06-04 00:35:28,135 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:28,135 64 Attacker 0 score 0
+2023-06-04 00:35:28,135 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:28,135 65 Attacker 0 score 0
+2023-06-04 00:35:28,135 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:28,135 66 Attacker 0 score 0
+2023-06-04 00:35:28,135 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:28,135 67 Attacker 0 score 0
+2023-06-04 00:35:28,135 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:28,135 68 Attacker 0 score 0
+2023-06-04 00:35:28,135 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:28,136 69 Attacker 0 score 0
+2023-06-04 00:35:28,136 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:28,136 70 Attacker 0 score 0
+2023-06-04 00:35:28,137 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:28,137 71 Attacker 0 score 0
+2023-06-04 00:35:28,137 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:28,137 72 Attacker 0 score 0
+2023-06-04 00:35:28,137 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:28,137 73 Attacker 0 score 0
+2023-06-04 00:35:28,138 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:28,138 74 Attacker 0 score 0
+2023-06-04 00:35:28,138 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:28,139 75 Attacker 0 score 0
+2023-06-04 00:35:28,139 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:28,139 76 Attacker 0 score 0
+2023-06-04 00:35:28,139 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:28,139 77 Attacker 0 score 0
+2023-06-04 00:35:28,139 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:28,139 78 Attacker 0 score 0
+2023-06-04 00:35:28,139 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:28,140 79 Attacker 0 score 0
+2023-06-04 00:35:28,141 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:28,141 80 Attacker 0 score 0
+2023-06-04 00:35:28,145 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:28,145 81 Attacker 0 score 0
+2023-06-04 00:35:28,145 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:28,145 82 Attacker 0 score 0
+2023-06-04 00:35:28,145 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:28,146 83 Attacker 0 score 0
+2023-06-04 00:35:28,146 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:28,147 84 Attacker 0 score 0
+2023-06-04 00:35:28,147 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:28,147 85 Attacker 0 score 0
+2023-06-04 00:35:28,147 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:28,147 86 Attacker 0 score 0
+2023-06-04 00:35:28,147 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:28,148 87 Attacker 0 score 0
+2023-06-04 00:35:28,148 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:28,148 88 Attacker 0 score 0
+2023-06-04 00:35:28,149 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:28,149 89 Attacker 0 score 0
+2023-06-04 00:35:28,149 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:28,149 90 Attacker 0 score 0
+2023-06-04 00:35:28,152 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:28,153 91 Attacker 0 score 0
+2023-06-04 00:35:28,153 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:28,153 92 Attacker 0 score 0
+2023-06-04 00:35:28,153 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:28,153 93 Attacker 0 score 0
+2023-06-04 00:35:28,153 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:28,153 94 Attacker 0 score 0
+2023-06-04 00:35:28,153 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:28,153 95 Attacker 0 score 0
+2023-06-04 00:35:28,154 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:28,155 96 Attacker 0 score 0
+2023-06-04 00:35:28,155 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:28,155 97 Attacker 0 score 0
+2023-06-04 00:35:28,155 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:28,155 98 Attacker 0 score 0
+2023-06-04 00:35:28,155 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:28,155 99 Attacker 0 score 0
+2023-06-04 00:35:28,155 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:28,156 100 Attacker 0 score 0
+2023-06-04 00:35:28,156 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:28,156 101 Attacker 0 score 0
+2023-06-04 00:35:28,156 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:28,156 102 Attacker 0 score 0
+2023-06-04 00:35:28,156 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:28,157 103 Attacker 0 score 0
+2023-06-04 00:35:28,157 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:28,157 104 Attacker 0 score 0
+2023-06-04 00:35:28,157 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:28,157 105 Attacker 0 score 0
+2023-06-04 00:35:28,157 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:28,157 106 Attacker 0 score 0
+2023-06-04 00:35:28,157 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:28,157 107 Attacker 0 score 0
+2023-06-04 00:35:28,158 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:28,158 108 Attacker 0 score 0
+2023-06-04 00:35:28,158 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:28,158 109 Attacker 0 score 0
+2023-06-04 00:35:28,158 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:28,158 110 Attacker 0 score 0
+2023-06-04 00:35:28,159 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:28,159 111 Attacker 0 score 0
+2023-06-04 00:35:28,159 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:28,159 112 Attacker 0 score 0
+2023-06-04 00:35:28,159 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:28,159 113 Attacker 0 score 0
+2023-06-04 00:35:28,159 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:28,159 114 Attacker 0 score 0
+2023-06-04 00:35:28,159 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:28,159 115 Attacker 0 score 0
+2023-06-04 00:35:28,161 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:28,161 116 Attacker 0 score 0
+2023-06-04 00:35:28,161 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:28,161 117 Attacker 0 score 0
+2023-06-04 00:35:28,161 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:28,161 118 Attacker 0 score 0
+2023-06-04 00:35:28,161 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:28,161 119 Attacker 0 score 0
+2023-06-04 00:35:28,161 120 Defender compromised cost 0 actions cost -12
+2023-06-04 00:35:28,161 120 Attacker 0 score 0
+2023-06-04 00:35:35,144 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:35,144 0 Attacker 0 score 0
+2023-06-04 00:35:35,145 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:35,145 1 Attacker 0 score 0
+2023-06-04 00:35:35,145 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:35,145 2 Attacker 0 score 0
+2023-06-04 00:35:35,145 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:35,145 3 Attacker 0 score 0
+2023-06-04 00:35:35,145 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:35,145 4 Attacker 0 score 0
+2023-06-04 00:35:35,145 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:35,146 5 Attacker 0 score 0
+2023-06-04 00:35:35,146 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:35,146 6 Attacker 0 score 0
+2023-06-04 00:35:35,146 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:35,146 7 Attacker 0 score 0
+2023-06-04 00:35:35,146 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:35,146 8 Attacker 0 score 0
+2023-06-04 00:35:35,146 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:35,146 9 Attacker 0 score 0
+2023-06-04 00:35:35,146 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:35,146 10 Attacker 0 score 0
+2023-06-04 00:35:35,147 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:35,147 11 Attacker 0 score 0
+2023-06-04 00:35:35,147 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:35,147 12 Attacker 0 score 0
+2023-06-04 00:35:35,147 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:35,147 13 Attacker 0 score 0
+2023-06-04 00:35:35,147 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:35,147 14 Attacker 0 score 0
+2023-06-04 00:35:35,147 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:35,147 15 Attacker 0 score 0
+2023-06-04 00:35:35,147 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:35,147 16 Attacker 0 score 0
+2023-06-04 00:35:35,147 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:35,147 17 Attacker 0 score 0
+2023-06-04 00:35:35,148 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:35,148 18 Attacker 0 score 0
+2023-06-04 00:35:35,148 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:35,148 19 Attacker 0 score 0
+2023-06-04 00:35:35,148 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:35,148 20 Attacker 0 score 0
+2023-06-04 00:35:35,150 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:35,150 21 Attacker 0 score 0
+2023-06-04 00:35:35,150 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:35,150 22 Attacker 0 score 0
+2023-06-04 00:35:35,150 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:35,150 23 Attacker 0 score 0
+2023-06-04 00:35:35,150 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:35,150 24 Attacker 0 score 0
+2023-06-04 00:35:35,150 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:35,150 25 Attacker 0 score 0
+2023-06-04 00:35:35,151 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:35,151 26 Attacker 0 score 0
+2023-06-04 00:35:35,151 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:35,151 27 Attacker 0 score 0
+2023-06-04 00:35:35,151 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:35,151 28 Attacker 0 score 0
+2023-06-04 00:35:35,151 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:35,151 29 Attacker 0 score 0
+2023-06-04 00:35:35,151 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:35,152 30 Attacker 0 score 0
+2023-06-04 00:35:35,152 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:35,152 31 Attacker 0 score 0
+2023-06-04 00:35:35,152 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:35,152 32 Attacker 0 score 0
+2023-06-04 00:35:35,152 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:35,152 33 Attacker 0 score 0
+2023-06-04 00:35:35,152 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:35,152 34 Attacker 0 score 0
+2023-06-04 00:35:35,152 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:35,152 35 Attacker 0 score 0
+2023-06-04 00:35:35,152 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:35,152 36 Attacker 0 score 0
+2023-06-04 00:35:35,152 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:35,153 37 Attacker 0 score 0
+2023-06-04 00:35:35,153 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:35,153 38 Attacker 0 score 0
+2023-06-04 00:35:35,153 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:35,153 39 Attacker 0 score 0
+2023-06-04 00:35:35,153 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:35,153 40 Attacker 0 score 0
+2023-06-04 00:35:35,154 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:35,154 41 Attacker 0 score 0
+2023-06-04 00:35:35,154 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:35,154 42 Attacker 0 score 0
+2023-06-04 00:35:35,154 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:35,154 43 Attacker 0 score 0
+2023-06-04 00:35:35,154 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:35,154 44 Attacker 0 score 0
+2023-06-04 00:35:35,154 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:35,154 45 Attacker 0 score 0
+2023-06-04 00:35:35,154 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:35,154 46 Attacker 0 score 0
+2023-06-04 00:35:35,154 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:35,154 47 Attacker 0 score 0
+2023-06-04 00:35:35,154 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:35,154 48 Attacker 0 score 0
+2023-06-04 00:35:35,155 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:35,155 49 Attacker 0 score 0
+2023-06-04 00:35:35,155 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:35,155 50 Attacker 0 score 0
+2023-06-04 00:35:35,156 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:35,156 51 Attacker 0 score 0
+2023-06-04 00:35:35,157 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:35,157 52 Attacker 0 score 0
+2023-06-04 00:35:35,157 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:35,157 53 Attacker 0 score 0
+2023-06-04 00:35:35,157 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:35,157 54 Attacker 0 score 0
+2023-06-04 00:35:35,157 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:35,157 55 Attacker 0 score 0
+2023-06-04 00:35:35,158 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:35,158 56 Attacker 0 score 0
+2023-06-04 00:35:35,158 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:35,158 57 Attacker 0 score 0
+2023-06-04 00:35:35,158 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:35,158 58 Attacker 0 score 0
+2023-06-04 00:35:35,158 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:35,158 59 Attacker 0 score 0
+2023-06-04 00:35:35,158 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:35,158 60 Attacker 0 score 0
+2023-06-04 00:35:35,158 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:35,158 61 Attacker 0 score 0
+2023-06-04 00:35:35,158 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:35,159 62 Attacker 0 score 0
+2023-06-04 00:35:35,159 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:35,159 63 Attacker 0 score 0
+2023-06-04 00:35:35,159 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:35,159 64 Attacker 0 score 0
+2023-06-04 00:35:35,159 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:35,159 65 Attacker 0 score 0
+2023-06-04 00:35:35,159 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:35,159 66 Attacker 0 score 0
+2023-06-04 00:35:35,159 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:35,159 67 Attacker 0 score 0
+2023-06-04 00:35:35,159 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:35,159 68 Attacker 0 score 0
+2023-06-04 00:35:35,159 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:35,159 69 Attacker 0 score 0
+2023-06-04 00:35:35,160 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:35,160 70 Attacker 0 score 0
+2023-06-04 00:35:35,160 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:35,160 71 Attacker 0 score 0
+2023-06-04 00:35:35,160 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:35,160 72 Attacker 0 score 0
+2023-06-04 00:35:35,160 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:35,160 73 Attacker 0 score 0
+2023-06-04 00:35:35,160 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:35,160 74 Attacker 0 score 0
+2023-06-04 00:35:35,160 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:35,160 75 Attacker 0 score 0
+2023-06-04 00:35:35,161 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:35,161 76 Attacker 0 score 0
+2023-06-04 00:35:35,161 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:35,161 77 Attacker 0 score 0
+2023-06-04 00:35:35,161 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:35,161 78 Attacker 0 score 0
+2023-06-04 00:35:35,161 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:35,161 79 Attacker 0 score 0
+2023-06-04 00:35:35,161 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:35,161 80 Attacker 0 score 0
+2023-06-04 00:35:35,163 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:35,163 81 Attacker 0 score 0
+2023-06-04 00:35:35,163 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:35,164 82 Attacker 0 score 0
+2023-06-04 00:35:35,164 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:35,164 83 Attacker 0 score 0
+2023-06-04 00:35:35,164 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:35,164 84 Attacker 0 score 0
+2023-06-04 00:35:35,164 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:35,164 85 Attacker 0 score 0
+2023-06-04 00:35:35,164 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:35,164 86 Attacker 0 score 0
+2023-06-04 00:35:35,164 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:35,164 87 Attacker 0 score 0
+2023-06-04 00:35:35,164 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:35,164 88 Attacker 0 score 0
+2023-06-04 00:35:35,164 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:35,164 89 Attacker 0 score 0
+2023-06-04 00:35:35,165 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:35,165 90 Attacker 0 score 0
+2023-06-04 00:35:35,165 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:35,165 91 Attacker 0 score 0
+2023-06-04 00:35:35,165 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:35,165 92 Attacker 0 score 0
+2023-06-04 00:35:35,165 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:35,165 93 Attacker 0 score 0
+2023-06-04 00:35:35,165 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:35,166 94 Attacker 0 score 0
+2023-06-04 00:35:35,166 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:35,166 95 Attacker 0 score 0
+2023-06-04 00:35:35,166 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:35,166 96 Attacker 0 score 0
+2023-06-04 00:35:35,166 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:35,166 97 Attacker 0 score 0
+2023-06-04 00:35:35,166 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:35,166 98 Attacker 0 score 0
+2023-06-04 00:35:35,166 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:35,166 99 Attacker 0 score 0
+2023-06-04 00:35:35,166 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:35,166 100 Attacker 0 score 0
+2023-06-04 00:35:35,167 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:35,167 101 Attacker 0 score 0
+2023-06-04 00:35:35,167 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:35,167 102 Attacker 0 score 0
+2023-06-04 00:35:35,167 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:35,167 103 Attacker 0 score 0
+2023-06-04 00:35:35,167 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:35,167 104 Attacker 0 score 0
+2023-06-04 00:35:35,167 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:35,167 105 Attacker 0 score 0
+2023-06-04 00:35:35,168 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:35,168 106 Attacker 0 score 0
+2023-06-04 00:35:35,168 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:35,168 107 Attacker 0 score 0
+2023-06-04 00:35:35,168 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:35,168 108 Attacker 0 score 0
+2023-06-04 00:35:35,168 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:35,168 109 Attacker 0 score 0
+2023-06-04 00:35:35,168 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:35,168 110 Attacker 0 score 0
+2023-06-04 00:35:35,169 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:35,169 111 Attacker 0 score 0
+2023-06-04 00:35:35,170 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:35,170 112 Attacker 0 score 0
+2023-06-04 00:35:35,170 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:35,170 113 Attacker 0 score 0
+2023-06-04 00:35:35,170 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:35,170 114 Attacker 0 score 0
+2023-06-04 00:35:35,170 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:35,170 115 Attacker 0 score 0
+2023-06-04 00:35:35,170 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:35,170 116 Attacker 0 score 0
+2023-06-04 00:35:35,170 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:35,170 117 Attacker 0 score 0
+2023-06-04 00:35:35,170 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:35,170 118 Attacker 0 score 0
+2023-06-04 00:35:35,170 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:35,170 119 Attacker 0 score 0
+2023-06-04 00:35:35,171 120 Defender compromised cost 100 actions cost -12
+2023-06-04 00:35:35,171 120 Attacker 0 score 100
+2023-06-04 00:35:42,083 0 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:42,083 0 Attacker 0 score 0
+2023-06-04 00:35:42,083 1 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:42,083 1 Attacker 0 score 0
+2023-06-04 00:35:42,083 2 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:42,084 2 Attacker 0 score 0
+2023-06-04 00:35:42,084 3 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:42,084 3 Attacker 0 score 0
+2023-06-04 00:35:42,084 4 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:42,084 4 Attacker 0 score 0
+2023-06-04 00:35:42,084 5 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:42,084 5 Attacker 0 score 0
+2023-06-04 00:35:42,084 6 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:42,084 6 Attacker 0 score 0
+2023-06-04 00:35:42,084 7 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:42,084 7 Attacker 0 score 0
+2023-06-04 00:35:42,085 8 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:42,085 8 Attacker 0 score 0
+2023-06-04 00:35:42,085 9 Defender compromised cost 0 actions cost 0
+2023-06-04 00:35:42,085 9 Attacker 0 score 0
+2023-06-04 00:35:42,085 10 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:42,085 10 Attacker 0 score 0
+2023-06-04 00:35:42,085 11 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:42,086 11 Attacker 0 score 0
+2023-06-04 00:35:42,086 12 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:42,086 12 Attacker 0 score 0
+2023-06-04 00:35:42,086 13 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:42,086 13 Attacker 0 score 0
+2023-06-04 00:35:42,086 14 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:42,086 14 Attacker 0 score 0
+2023-06-04 00:35:42,086 15 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:42,086 15 Attacker 0 score 0
+2023-06-04 00:35:42,086 16 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:42,086 16 Attacker 0 score 0
+2023-06-04 00:35:42,086 17 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:42,086 17 Attacker 0 score 0
+2023-06-04 00:35:42,087 18 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:42,087 18 Attacker 0 score 0
+2023-06-04 00:35:42,087 19 Defender compromised cost 0 actions cost -1
+2023-06-04 00:35:42,087 19 Attacker 0 score 0
+2023-06-04 00:35:42,087 20 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:42,087 20 Attacker 0 score 0
+2023-06-04 00:35:42,088 21 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:42,088 21 Attacker 0 score 0
+2023-06-04 00:35:42,089 22 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:42,089 22 Attacker 0 score 0
+2023-06-04 00:35:42,089 23 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:42,089 23 Attacker 0 score 0
+2023-06-04 00:35:42,089 24 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:42,089 24 Attacker 0 score 0
+2023-06-04 00:35:42,089 25 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:42,089 25 Attacker 0 score 0
+2023-06-04 00:35:42,089 26 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:42,089 26 Attacker 0 score 0
+2023-06-04 00:35:42,089 27 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:42,089 27 Attacker 0 score 0
+2023-06-04 00:35:42,089 28 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:42,089 28 Attacker 0 score 0
+2023-06-04 00:35:42,090 29 Defender compromised cost 0 actions cost -2
+2023-06-04 00:35:42,090 29 Attacker 0 score 0
+2023-06-04 00:35:42,090 30 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:42,090 30 Attacker 0 score 0
+2023-06-04 00:35:42,090 31 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:42,090 31 Attacker 0 score 0
+2023-06-04 00:35:42,091 32 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:42,091 32 Attacker 0 score 0
+2023-06-04 00:35:42,091 33 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:42,091 33 Attacker 0 score 0
+2023-06-04 00:35:42,091 34 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:42,091 34 Attacker 0 score 0
+2023-06-04 00:35:42,091 35 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:42,091 35 Attacker 0 score 0
+2023-06-04 00:35:42,091 36 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:42,091 36 Attacker 0 score 0
+2023-06-04 00:35:42,091 37 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:42,091 37 Attacker 0 score 0
+2023-06-04 00:35:42,091 38 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:42,091 38 Attacker 0 score 0
+2023-06-04 00:35:42,092 39 Defender compromised cost 0 actions cost -3
+2023-06-04 00:35:42,092 39 Attacker 0 score 0
+2023-06-04 00:35:42,092 40 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:42,092 40 Attacker 0 score 0
+2023-06-04 00:35:42,092 41 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:42,092 41 Attacker 0 score 0
+2023-06-04 00:35:42,093 42 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:42,093 42 Attacker 0 score 0
+2023-06-04 00:35:42,093 43 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:42,093 43 Attacker 0 score 0
+2023-06-04 00:35:42,093 44 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:42,093 44 Attacker 0 score 0
+2023-06-04 00:35:42,093 45 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:42,093 45 Attacker 0 score 0
+2023-06-04 00:35:42,093 46 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:42,093 46 Attacker 0 score 0
+2023-06-04 00:35:42,093 47 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:42,093 47 Attacker 0 score 0
+2023-06-04 00:35:42,093 48 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:42,093 48 Attacker 0 score 0
+2023-06-04 00:35:42,093 49 Defender compromised cost 0 actions cost -4
+2023-06-04 00:35:42,094 49 Attacker 0 score 0
+2023-06-04 00:35:42,094 50 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:42,094 50 Attacker 0 score 0
+2023-06-04 00:35:42,095 51 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:42,095 51 Attacker 0 score 0
+2023-06-04 00:35:42,095 52 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:42,095 52 Attacker 0 score 0
+2023-06-04 00:35:42,095 53 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:42,096 53 Attacker 0 score 0
+2023-06-04 00:35:42,096 54 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:42,096 54 Attacker 0 score 0
+2023-06-04 00:35:42,096 55 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:42,096 55 Attacker 0 score 0
+2023-06-04 00:35:42,096 56 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:42,096 56 Attacker 0 score 0
+2023-06-04 00:35:42,096 57 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:42,096 57 Attacker 0 score 0
+2023-06-04 00:35:42,097 58 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:42,097 58 Attacker 0 score 0
+2023-06-04 00:35:42,097 59 Defender compromised cost 0 actions cost -5
+2023-06-04 00:35:42,097 59 Attacker 0 score 0
+2023-06-04 00:35:42,097 60 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:42,097 60 Attacker 0 score 0
+2023-06-04 00:35:42,098 61 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:42,098 61 Attacker 0 score 0
+2023-06-04 00:35:42,098 62 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:42,098 62 Attacker 0 score 0
+2023-06-04 00:35:42,098 63 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:42,098 63 Attacker 0 score 0
+2023-06-04 00:35:42,098 64 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:42,098 64 Attacker 0 score 0
+2023-06-04 00:35:42,098 65 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:42,098 65 Attacker 0 score 0
+2023-06-04 00:35:42,099 66 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:42,099 66 Attacker 0 score 0
+2023-06-04 00:35:42,099 67 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:42,099 67 Attacker 0 score 0
+2023-06-04 00:35:42,099 68 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:42,099 68 Attacker 0 score 0
+2023-06-04 00:35:42,099 69 Defender compromised cost 0 actions cost -6
+2023-06-04 00:35:42,099 69 Attacker 0 score 0
+2023-06-04 00:35:42,099 70 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:42,099 70 Attacker 0 score 0
+2023-06-04 00:35:42,100 71 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:42,100 71 Attacker 0 score 0
+2023-06-04 00:35:42,100 72 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:42,100 72 Attacker 0 score 0
+2023-06-04 00:35:42,100 73 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:42,100 73 Attacker 0 score 0
+2023-06-04 00:35:42,100 74 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:42,100 74 Attacker 0 score 0
+2023-06-04 00:35:42,101 75 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:42,101 75 Attacker 0 score 0
+2023-06-04 00:35:42,101 76 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:42,101 76 Attacker 0 score 0
+2023-06-04 00:35:42,101 77 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:42,101 77 Attacker 0 score 0
+2023-06-04 00:35:42,101 78 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:42,101 78 Attacker 0 score 0
+2023-06-04 00:35:42,101 79 Defender compromised cost 0 actions cost -7
+2023-06-04 00:35:42,101 79 Attacker 0 score 0
+2023-06-04 00:35:42,101 80 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:42,102 80 Attacker 0 score 0
+2023-06-04 00:35:42,103 81 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:42,103 81 Attacker 0 score 0
+2023-06-04 00:35:42,103 82 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:42,103 82 Attacker 0 score 0
+2023-06-04 00:35:42,104 83 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:42,104 83 Attacker 0 score 0
+2023-06-04 00:35:42,104 84 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:42,104 84 Attacker 0 score 0
+2023-06-04 00:35:42,104 85 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:42,104 85 Attacker 0 score 0
+2023-06-04 00:35:42,104 86 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:42,104 86 Attacker 0 score 0
+2023-06-04 00:35:42,104 87 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:42,104 87 Attacker 0 score 0
+2023-06-04 00:35:42,104 88 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:42,104 88 Attacker 0 score 0
+2023-06-04 00:35:42,104 89 Defender compromised cost 0 actions cost -8
+2023-06-04 00:35:42,105 89 Attacker 0 score 0
+2023-06-04 00:35:42,105 90 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:42,105 90 Attacker 0 score 0
+2023-06-04 00:35:42,105 91 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:42,105 91 Attacker 0 score 0
+2023-06-04 00:35:42,105 92 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:42,105 92 Attacker 0 score 0
+2023-06-04 00:35:42,105 93 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:42,105 93 Attacker 0 score 0
+2023-06-04 00:35:42,106 94 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:42,106 94 Attacker 0 score 0
+2023-06-04 00:35:42,106 95 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:42,106 95 Attacker 0 score 0
+2023-06-04 00:35:42,106 96 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:42,106 96 Attacker 0 score 0
+2023-06-04 00:35:42,106 97 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:42,106 97 Attacker 0 score 0
+2023-06-04 00:35:42,106 98 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:42,106 98 Attacker 0 score 0
+2023-06-04 00:35:42,106 99 Defender compromised cost 0 actions cost -9
+2023-06-04 00:35:42,106 99 Attacker 0 score 0
+2023-06-04 00:35:42,107 100 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:42,107 100 Attacker 0 score 0
+2023-06-04 00:35:42,108 101 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:42,108 101 Attacker 0 score 0
+2023-06-04 00:35:42,108 102 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:42,108 102 Attacker 0 score 0
+2023-06-04 00:35:42,108 103 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:42,108 103 Attacker 0 score 0
+2023-06-04 00:35:42,108 104 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:42,108 104 Attacker 0 score 0
+2023-06-04 00:35:42,108 105 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:42,108 105 Attacker 0 score 0
+2023-06-04 00:35:42,108 106 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:42,109 106 Attacker 0 score 0
+2023-06-04 00:35:42,109 107 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:42,109 107 Attacker 0 score 0
+2023-06-04 00:35:42,109 108 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:42,109 108 Attacker 0 score 0
+2023-06-04 00:35:42,109 109 Defender compromised cost 0 actions cost -10
+2023-06-04 00:35:42,109 109 Attacker 0 score 0
+2023-06-04 00:35:42,109 110 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:42,109 110 Attacker 0 score 0
+2023-06-04 00:35:42,110 111 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:42,110 111 Attacker 0 score 0
+2023-06-04 00:35:42,110 112 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:42,110 112 Attacker 0 score 0
+2023-06-04 00:35:42,110 113 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:42,110 113 Attacker 0 score 0
+2023-06-04 00:35:42,110 114 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:42,110 114 Attacker 0 score 0
+2023-06-04 00:35:42,110 115 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:42,111 115 Attacker 0 score 0
+2023-06-04 00:35:42,111 116 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:42,111 116 Attacker 0 score 0
+2023-06-04 00:35:42,111 117 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:42,111 117 Attacker 0 score 0
+2023-06-04 00:35:42,111 118 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:42,111 118 Attacker 0 score 0
+2023-06-04 00:35:42,111 119 Defender compromised cost 0 actions cost -11
+2023-06-04 00:35:42,111 119 Attacker 0 score 0
+2023-06-04 00:35:42,111 120 Defender compromised cost 0 actions cost -12
+2023-06-04 00:35:42,112 120 Attacker 0 score 0
